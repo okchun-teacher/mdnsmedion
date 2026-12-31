@@ -1,0 +1,21 @@
+/* 이전 디자인 위에 더한 기능 */
+.menu-btn{display:none;align-items:center;gap:7px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);font:600 .92rem/1 var(--font);color:var(--ink);cursor:pointer}.menu-btn svg{width:18px;height:18px}
+.nav a[hidden]{display:none}
+@media (max-width:1120px){.menu-btn{display:inline-flex}.nav{position:absolute;inset:100% 0 auto;margin:0;padding:8px max(16px,env(safe-area-inset-left)) 18px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 24px 40px -28px rgba(20,25,32,.5)}.nav.open{display:grid}.nav a{padding:13px 12px;font-size:1.08rem;border-radius:10px}.nav small{margin-left:.6em}}
+@media (max-width:640px){.site-header .wrap{gap:8px}.site-header .btn{display:none}.logo img{height:27px}.lang-switch button{padding:.7em .6em;min-height:36px}.menu-btn{padding:0 11px}}
+.find{margin-bottom:18px}.find input{width:min(100%,420px);min-height:48px;padding:10px 18px;border:1px solid #8A919B;border-radius:999px;background:var(--raised);font:inherit;font-size:1rem;color:var(--ink)}
+.more{margin-top:28px}
+.about-side{display:grid;gap:36px;align-content:start}.about-side .leaders{grid-template-columns:1fr 1fr;margin-top:0}.about-intro,.brand-body p,.greeting p,.featured p{white-space:pre-line}#about .greeting{margin-top:48px}
+.news{list-style:none;margin:0;padding:0}.news li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}.news time{color:var(--ink-3)}.news h3{font-size:1.2rem;margin-bottom:6px}.news p{white-space:pre-line;color:var(--ink-2)}
+#faq{background:var(--raised);border-top:1px solid var(--line)}.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,88px)}.faq .section-head{margin:0;align-content:start}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{position:relative;list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:600;font-size:1.1rem}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"";position:absolute;right:8px;top:28px;width:9px;height:9px;border:solid var(--ink-2);border-width:0 2px 2px 0;transform:rotate(45deg)}.faq [open] summary::after{transform:rotate(225deg);top:33px}.faq details p{padding-bottom:22px;color:var(--ink-2)}
+.privacy p{font-size:.86rem;line-height:1.6;color:var(--ink-2);background:var(--bg);border-radius:10px;padding:14px 16px}
+.hp{position:absolute;left:-9999px}.field [aria-invalid=true]{border:2px solid #B3261E}.err{color:#B3261E;font-size:.86rem;font-weight:500}
+.field input,.field select,.field textarea{border-color:#8A919B}.btn-primary{color:#15181D}
+@media (max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}.news li{grid-template-columns:1fr;gap:4px}}
+@media (max-width:460px){.about-side .leaders{grid-template-columns:minmax(0,1fr)}}
+.about-grid .section-head{align-content:start}.facts .maps{flex-wrap:wrap}.facts .maps a{white-space:nowrap}
+@media (max-width:1120px){.nav a{text-align:left}}
+@media (max-width:800px){.proc{gap:0}.proc-step+.proc-step{margin-top:44px}}
+@media (max-width:640px){.line-tab{padding-right:38px}.line-tab .count{right:12px}.grid{grid-template-columns:1fr 1fr;gap:12px}.item-body{padding:12px}.item-name{font-size:.93rem}}
+.review{margin:0;background:#FFC000;color:#15181D;text-align:center;font-weight:600;font-size:.9rem;padding:8px 16px}.review-form{background:#FFF3CC;color:#4A3500;border-radius:10px;padding:12px 16px;font-size:.92rem;font-weight:600}

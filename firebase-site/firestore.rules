@@ -1,0 +1,50 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // admins 컬렉션에 본인 UID 문서가 있는 계정만 관리자입니다.
+    // 이 문서는 Firebase 콘솔에서만 만들 수 있습니다(웹에서는 쓰기 금지).
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    match /site/{doc} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /history/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /notices/{id} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // 방문자는 새 문의를 보낼 수만 있고, 읽기·수정·삭제는 관리자만 합니다.
+    function text(d, key, min, max) {
+      return d[key] is string && d[key].size() >= min && d[key].size() <= max;
+    }
+    function validInquiry(d) {
+      return d.keys().hasOnly(['name','org','email','tel','country','product','message','consent','status','createdAt'])
+        && d.keys().hasAll(['name','org','email','tel','country','product','message','consent','status','createdAt'])
+        && text(d, 'name', 1, 80) && text(d, 'org', 1, 120)
+        && text(d, 'email', 5, 160) && d.email.matches('[^@ ]+@[^@ ]+[.][^@ ]+')
+        && text(d, 'tel', 0, 40) && text(d, 'country', 0, 60)
+        && d.product in ['dual-decomp','dual-fusion','one-fusion','other']
+        && text(d, 'message', 0, 3000)
+        && d.consent == true && d.status == 'new' && d.createdAt == request.time;
+    }
+    match /inquiries/{id} {
+      allow create: if validInquiry(request.resource.data);
+      allow read, delete: if isAdmin();
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
+    }
+  }
+}

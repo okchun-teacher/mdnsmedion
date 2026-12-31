@@ -1,0 +1,1440 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><!-- 검토용: 정식 공개 때 삭제 -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="엠디앤컴퍼니는 양방향·단방향 척추 내시경 감압술과 유합술에 쓰이는 수술 기구를 공급합니다.">
+<style>
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>엠디앤컴퍼니 | 척추 내시경 수술 기구 MD&amp;Company</title>
+<meta property="og:title" content="엠디앤컴퍼니 | 척추 내시경 수술 기구">
+<meta property="og:description" content="양방향·단방향 척추 내시경 감압술과 유합술 기구를 공급합니다.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"엠디앤컴퍼니","alternateName":"MD&Company","description":"척추 내시경 수술 기구 공급","address":{"@type":"PostalAddress","addressCountry":"KR","addressLocality":"서울특별시 종로구","streetAddress":"삼봉로 81, 두산위브파빌리온 1103호"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
+<style>
+/* Layout: brushed stainless. Cool aluminium ground, graphite type with a polished-metal gradient on the big headlines,
+   instruments shown on steel plates, one graphite band for the featured product. MD&company orange is the only colour,
+   kept for actions; S-MEDiOn yellow appears only in its own brand section. The hero is a slow liquid-silver surface. */
+:root {
+  --bg: #F2F3F5;
+  --raised: #FFFFFF;
+  --plate-a: #F8F9FA;    /* steel plate, light end */
+  --plate-b: #DFE3E8;    /* steel plate, dark end */
+  --line: #D6DAE0;
+  --ink: #14171C;
+  --ink-2: #4A515B;
+  --ink-3: #7B838E;
+  --graphite: #15181D;
+  --graphite-hi: #343A43;
+  --on-graphite: #F1F3F6;
+  --on-graphite-2: #A5ADB8;
+  --accent: #F07A00;
+  --accent-ink: #FFFFFF;
+  --accent-text: #B35800;
+  --yellow: #FFB400;
+  --todo-bg: #FBF1DE;
+  --todo-ink: #7A5200;
+  color-scheme: light;
+  --type-metal: linear-gradient(176deg, #0E1116 18%, #5B6470 96%);
+  --type-metal-dark: linear-gradient(176deg, #FFFFFF 18%, #9AA3AE 96%);
+  /* liquid-silver shader ramp: shadow, base, sheen, highlight */
+  --sh-0: #AEB6C0; --sh-1: #D5DAE0; --sh-2: #ECEEF1; --sh-3: #FFFFFF;
+  --pool: rgba(255, 255, 255, .55);  /* light pool under the hero instrument */
+
+  --font: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --t-hero: clamp(2.6rem, 1.4rem + 3.4vw, 4.4rem);
+  --t-h2: clamp(1.8rem, 1.2rem + 1.9vw, 2.8rem);
+  --t-body: 1.0625rem;
+  --t-small: 0.875rem;
+  --wrap: 1240px;
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font); font-size: var(--t-body); line-height: 1.7;
+  word-break: keep-all; -webkit-font-smoothing: antialiased;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+h1, h2, h3 { margin: 0; line-height: 1.18; text-wrap: balance; letter-spacing: -0.025em; }
+p { margin: 0; }
+a { color: inherit; }
+img { display: block; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.wrap {
+  max-width: var(--wrap); margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 720px) { .wrap { padding-left: max(40px, env(safe-area-inset-left, 0px)); padding-right: max(40px, env(safe-area-inset-right, 0px)); } }
+
+.metal { background: var(--type-metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.todo {
+  background: var(--todo-bg); color: var(--todo-ink);
+  border-radius: 3px; padding: 0 0.3em; font-weight: 500; box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--todo-ink) 35%, transparent);
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+.kicker { font-size: var(--t-small); font-weight: 600; color: var(--ink-3); letter-spacing: .02em; }
+
+/* Buttons: orange for the action, brushed steel for the alternative */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 50px; padding: 0 1.5em; border-radius: 999px; border: 0;
+  font: 600 1rem/1 var(--font); text-decoration: none; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 8px 20px -8px rgba(240, 122, 0, .55); }
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-steel {
+  color: #1B1F25;
+  background: linear-gradient(180deg, #FFFFFF 0%, #E7EAEE 48%, #D3D8DE 52%, #EEF0F3 100%);
+  box-shadow: 0 0 0 1px rgba(20, 25, 32, .14), 0 1px 0 #fff inset, 0 6px 16px -8px rgba(20, 25, 32, .35);
+}
+.btn-steel:hover { box-shadow: 0 0 0 1px rgba(20, 25, 32, .24), 0 1px 0 #fff inset, 0 10px 22px -10px rgba(20, 25, 32, .45); }
+
+/* Header */
+.site-header {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: saturate(1.2) blur(14px); -webkit-backdrop-filter: saturate(1.2) blur(14px);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+}
+.site-header .wrap { display: flex; align-items: center; gap: 28px; min-height: 68px; }
+.logo { display: block; line-height: 0; }
+.logo img { height: 34px; width: auto; }
+.nav { display: flex; gap: 2px; margin-left: auto; }
+.nav a { text-decoration: none; color: var(--ink-2); font-size: .95rem; font-weight: 500; padding: .5em .85em; border-radius: 999px; transition: color .15s, background-color .15s; }
+.nav a:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.site-header .btn { min-height: 42px; font-size: .95rem; padding: 0 1.2em; }
+@media (max-width: 1120px) { .nav { display: none; } .site-header .btn { margin-left: auto; } }
+
+/* Hero: a liquid-silver surface, the instruments passing over it one at a time */
+.hero { position: relative; overflow: hidden; isolation: isolate; background: var(--sh-1); }
+.hero canvas.silver { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.hero::after { /* calm field behind the type */
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(60% 85% at 18% 50%, color-mix(in srgb, var(--bg) 65%, transparent), transparent 72%);
+}
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: center; gap: 48px; min-height: min(780px, 90vh); padding-block: 64px 72px; }
+.hero-copy { display: grid; gap: 32px; align-content: center; }
+.hero h1 { font-size: var(--t-hero); font-weight: 700; letter-spacing: -0.05em; line-height: 1.06; }
+.hero h1 .line { display: block; padding-bottom: .05em; }
+.hero h1 .light { font-weight: 300; letter-spacing: -0.04em; }
+.hero-lead { font-size: 1.1rem; color: var(--ink-2); max-width: 31em; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 6px 26px; font-size: var(--t-small); color: var(--ink-3); padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.hero-meta b { color: var(--ink); font-weight: 600; }
+
+.hero-object { position: relative; margin: 0; width: 100%; }
+/* The photo's white ground multiplies away into the silver. Nothing between a slide and .hero may create a
+   stacking context (transform, opacity, filter), or the blend stops at that layer and the white shows. */
+.hero-object::before {
+  content: ""; position: absolute; inset: -4% -2% 18%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, var(--pool) 0%, color-mix(in srgb, var(--pool) 60%, transparent) 55%, transparent 100%);
+}
+.slides { position: relative; aspect-ratio: 3 / 2; }
+.slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; opacity: 0; transform: rotate(var(--r, -6deg)) scale(var(--s, 1.18)); }
+.slide.is-current { opacity: 1; }
+/* A line of light crossing the instrument. It is masked to the instrument's own shape, built from the photo,
+   so the surface catches the light and the silver behind it doesn't. */
+.shine {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: linear-gradient(104deg, transparent 42%, rgba(255, 255, 255, .16) 47%, rgba(255, 255, 255, .7) 50%, rgba(255, 255, 255, .16) 53%, transparent 58%);
+  background-size: 300% 100%; background-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}
+
+/* Spec line under the instrument: hairline timer, then count, name and code, then controls */
+.slide-bar-wrap { display: grid; gap: 14px; margin: 8px 4% 0; }
+.slide-track { height: 1px; background: color-mix(in srgb, var(--ink) 16%, transparent); overflow: hidden; }
+.slide-track i { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); }
+.slide-info { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px; }
+.slide-count { font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.slide-label { display: grid; min-height: 2.8em; align-content: center; }
+.slide-label b { font-weight: 600; font-size: 1rem; color: var(--ink); }
+.slide-label span { font-size: .82rem; color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slide-ctrl { display: flex; gap: 6px; }
+.slide-btn {
+  width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; color: var(--ink);
+  background: color-mix(in srgb, var(--raised) 55%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 16%, transparent);
+  transition: background-color .15s, box-shadow .15s;
+}
+.slide-btn:hover { background: var(--raised); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 30%, transparent); }
+.slide-btn svg { width: 14px; height: 14px; }
+.slide-btn .i-play, .slide-btn[aria-pressed="true"] .i-pause { display: none; }
+.slide-btn[aria-pressed="true"] .i-play { display: block; }
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-columns: 1fr; min-height: 0; padding-block: 40px 64px; }
+  .hero-object { order: -1; }
+}
+
+/* Sections */
+.section { padding-block: clamp(72px, 9vw, 128px); }
+.section-head { display: grid; gap: 14px; max-width: 42em; margin-bottom: clamp(36px, 4vw, 60px); }
+.section-head h2 { font-size: var(--t-h2); font-weight: 700; }
+.section-head p { color: var(--ink-2); }
+.plate { background: linear-gradient(160deg, var(--plate-a) 0%, var(--plate-b) 100%); }
+
+/* Product matrix */
+.matrix-scroll { overflow-x: auto; margin-bottom: clamp(48px, 6vw, 80px); }
+.matrix { width: 100%; min-width: 600px; border-collapse: separate; border-spacing: 0; background: var(--raised); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.matrix th, .matrix td { padding: 20px 24px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.matrix tr:last-child th, .matrix tr:last-child td { border-bottom: 0; }
+.matrix td + td, .matrix th + td, .matrix thead th + th { border-left: 1px solid var(--line); }
+.matrix thead th { font-size: var(--t-small); font-weight: 600; color: var(--ink-2); background: color-mix(in srgb, var(--ink) 4%, var(--raised)); }
+.matrix tbody th { width: 28%; font-weight: 600; }
+.matrix tbody th small { display: block; font-weight: 400; color: var(--ink-3); font-size: var(--t-small); }
+.matrix a { display: grid; gap: 2px; text-decoration: none; font-weight: 600; }
+.matrix a span { font-weight: 400; font-size: var(--t-small); color: var(--ink-2); }
+.matrix a:hover { color: var(--accent-text); }
+.matrix .none { color: var(--ink-3); font-size: var(--t-small); }
+
+.lines { display: grid; gap: clamp(56px, 7vw, 104px); }
+.line { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.line:nth-child(even) .line-photo { order: 2; }
+.line-photo { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 0 0 1px var(--line); }
+.line-photo img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.35) contrast(1.06) brightness(1.03); }
+.line-photo.on-white img { object-fit: contain; mix-blend-mode: multiply; filter: none; transform: scale(1.3); }
+.line-body { min-width: 0; display: grid; gap: 14px; }
+.line-body h3 { font-size: clamp(1.45rem, 1.1rem + 1vw, 2rem); font-weight: 700; }
+.line-body .en { color: var(--ink-3); font-size: var(--t-small); }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: var(--t-small); padding: .3em .85em; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); font-weight: 500; background: var(--raised); }
+.instruments { list-style: none; margin: 6px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.instruments li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.instruments li span:last-child { color: var(--ink-3); font-size: var(--t-small); }
+.line-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.text-link { font-weight: 600; color: var(--accent-text); text-decoration: none; justify-self: start; border-bottom: 1.5px solid currentColor; padding-bottom: 2px; }
+@media (max-width: 800px) { .line { grid-template-columns: 1fr; } .line:nth-child(even) .line-photo { order: 0; } }
+
+/* Procedure: the eX TLIF sequence. Static list by default; on wide screens the image stage sticks and follows the scroll. */
+.procedure { background: var(--raised); border-block: 1px solid var(--line); }
+.proc { display: grid; gap: 48px; }
+.proc-step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.proc-num { font-size: var(--t-small); font-weight: 600; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.proc-text { display: grid; gap: 12px; max-width: 30em; }
+.proc-text h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); font-weight: 700; }
+.proc-text p { color: var(--ink-2); }
+.proc-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.proc-tools span { font-size: var(--t-small); padding: .3em .8em; border-radius: 999px; background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.proc-img { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; }
+.proc-img img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; transform: scale(var(--zoom, 1.2)); }
+.proc-stage, .proc-rail { display: none; }
+.proc-note { margin-top: 32px; font-size: var(--t-small); color: var(--ink-3); }
+@media (max-width: 800px) { .proc-step { grid-template-columns: 1fr; gap: 20px; } .proc-img { order: -1; } }
+
+.staged .proc { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 72px; align-items: start; }
+.staged .proc-list { display: grid; }
+.staged .proc-step { grid-template-columns: 1fr; min-height: 78vh; align-content: center; }
+.staged .proc-step .proc-img { display: none; }
+.staged .proc-step .proc-text { opacity: .28; transition: opacity .5s ease; }
+.staged .proc-step.is-active .proc-text { opacity: 1; }
+.staged .proc-stage { display: block; position: sticky; top: max(100px, calc(50vh - 240px)); }
+.staged .proc-frame { position: relative; aspect-ratio: 4 / 3; border-radius: 24px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -40px rgba(20, 25, 32, .35); }
+.staged .proc-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; opacity: 0; transform: scale(calc(var(--zoom, 1.2) * 1.06)); transition: opacity .6s ease, transform 1.2s cubic-bezier(.2,.7,.1,1); }
+.staged .proc-frame img.is-active { opacity: 1; transform: scale(var(--zoom, 1.2)); }
+.staged .proc-rail { display: flex; gap: 6px; margin-top: 18px; }
+.staged .proc-rail span { flex: 1; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .staged .proc-frame img, .staged .proc-step .proc-text { transition: none; } }
+.staged .proc-rail i { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+
+/* Catalog */
+.steps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.step {
+  font: 500 .95rem/1 var(--font); color: var(--ink-2); background: transparent;
+  border: 1px solid var(--line); border-radius: 999px; padding: .75em 1.15em; cursor: pointer;
+  display: inline-flex; gap: .5em; align-items: center; transition: color .15s, border-color .15s, background-color .15s;
+}
+.step:hover { border-color: var(--ink-3); color: var(--ink); }
+.step[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.step .count { font-size: .8rem; opacity: .65; font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 20px; }
+.item { display: grid; grid-template-rows: auto 1fr; border-radius: var(--radius); overflow: hidden; background: var(--raised); border: 1px solid var(--line); }
+.item-photo { position: relative; aspect-ratio: 3 / 2; overflow: hidden; }
+.item-photo img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transform: scale(var(--zoom, 1.15)); transition: transform .5s cubic-bezier(.2,.7,.1,1); }
+.item-photo::after { /* a light sweep across the steel on hover */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.55) 50%, transparent 65%);
+  transform: translateX(-120%); transition: transform .9s cubic-bezier(.2,.7,.1,1);
+}
+.item:hover .item-photo img { transform: scale(calc(var(--zoom, 1.15) * 1.05)); }
+.item:hover .item-photo::after { transform: translateX(120%); }
+.item-body { padding: 16px 18px 18px; display: grid; gap: 4px; align-content: start; }
+.item-name { font-weight: 600; font-size: 1.02rem; line-height: 1.35; }
+.item-code { font-size: var(--t-small); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.item-group { font-size: .8rem; color: var(--ink-3); margin-top: 4px; }
+.check { justify-self: start; margin-top: 6px; font-size: .78rem; font-weight: 600; padding: .2em .6em; border-radius: 4px; background: var(--todo-bg); color: var(--todo-ink); }
+.steps[hidden] { display: none; }
+.line-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 18px; }
+.line-tab {
+  display: grid; justify-items: start; gap: 2px; text-align: left; padding: 14px 16px; border-radius: 14px; cursor: pointer;
+  font: 600 .98rem/1.3 var(--font); color: var(--ink-2); background: var(--raised); border: 1px solid var(--line);
+  position: relative; transition: border-color .15s, color .15s, box-shadow .15s;
+}
+.line-tab em { font-style: normal; font-weight: 400; font-size: .8rem; color: var(--ink-3); }
+.line-tab .count { position: absolute; top: 14px; right: 16px; font-size: .8rem; font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.line-tab:hover { border-color: var(--ink-3); color: var(--ink); }
+.line-tab[aria-selected="true"] { color: var(--ink); border-color: var(--ink); box-shadow: inset 0 -3px 0 var(--accent); }
+@media (max-width: 860px) { .line-tabs { grid-template-columns: 1fr 1fr; } }
+.item-photo.photo { background: #1C2028; }
+.item-photo.photo img { mix-blend-mode: normal; object-fit: cover; transform: none; }
+.line-photo.stage { background: #1C2028; aspect-ratio: 3 / 2; }
+.line-photo.stage img { filter: none; }
+.featured-photo.stage img { filter: none; }
+.item:hover .item-photo.photo img { transform: scale(1.04); }
+.catalog-note { margin-top: 24px; font-size: var(--t-small); color: var(--ink-3); }
+
+/* Featured: graphite band under a spotlight */
+.featured { position: relative; color: var(--on-graphite); background: radial-gradient(60% 90% at 28% 45%, var(--graphite-hi) 0%, var(--graphite) 70%); overflow: hidden; }
+.featured .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(36px, 5vw, 88px); align-items: center; padding-block: clamp(80px, 9vw, 136px); }
+.featured-photo { border-radius: 20px; overflow: hidden; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 50px 90px -40px rgba(0,0,0,.8); }
+.featured-photo img { width: 100%; height: auto; filter: saturate(.25) contrast(1.1) brightness(.95); }
+.featured-body { display: grid; gap: 22px; min-width: 0; }
+.featured .kicker { color: var(--on-graphite-2); }
+.featured h2 { font-size: var(--t-h2); background: var(--type-metal-dark); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.featured p { color: var(--on-graphite-2); }
+.featured .todo { background: rgba(255, 180, 0, .16); color: #FFD27A; }
+.features { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid rgba(255,255,255,.12); }
+.features li { padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.12); display: grid; gap: 4px; }
+.features b { font-weight: 600; color: var(--on-graphite); }
+@media (max-width: 800px) { .featured .wrap { grid-template-columns: 1fr; } }
+
+/* Figures and about */
+.figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); margin: 0; }
+.figures div { padding: 30px 24px 30px 0; display: grid; gap: 6px; }
+.figures div + div { padding-left: 24px; border-left: 1px solid var(--line); }
+.figures dt { order: 2; font-size: var(--t-small); color: var(--ink-2); }
+.figures dd { margin: 0; font-size: 2.2rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+@media (max-width: 760px) {
+  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .figures div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .figures div:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(32px, 5vw, 88px); margin-top: clamp(56px, 6vw, 88px); }
+.about-intro { font-size: 1.2rem; line-height: 1.75; }
+.pillars { display: grid; border-top: 1px solid var(--line); }
+.pillar { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.pillar h3 { font-size: 1rem; font-weight: 600; color: var(--ink-3); padding-top: 2px; }
+.pillar div { display: grid; gap: 6px; }
+.pillar strong { font-size: 1.15rem; font-weight: 600; }
+.pillar p { color: var(--ink-2); }
+@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } .pillar { grid-template-columns: 1fr; gap: 6px; } }
+.leaders { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr); gap: 20px; margin-top: clamp(48px, 6vw, 80px); }
+.leader { border-radius: var(--radius); padding: 28px; display: grid; gap: 4px; align-content: end; min-height: 190px; color: #15181D; box-shadow: 0 0 0 1px var(--line); }
+.leader .role { font-size: var(--t-small); color: #4A515B; }
+.leader .name { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.02em; }
+.leader .en { font-size: var(--t-small); color: #6E7681; letter-spacing: .04em; }
+.greeting { margin: 0; padding: 28px; border-left: 2px solid var(--accent); display: grid; align-content: center; }
+.greeting p { font-size: 1.1rem; }
+@media (max-width: 860px) { .leaders { grid-template-columns: 1fr 1fr; } .greeting { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .leaders { grid-template-columns: 1fr; } }
+
+/* Brand: the one place S-MEDiOn yellow shows */
+.brand { background: var(--raised); border-block: 1px solid var(--line); }
+.brand .wrap { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-block: clamp(64px, 7vw, 104px); }
+.brand-mark { width: 100%; max-width: 260px; }
+.brand-mark img { width: 100%; height: auto; }
+.brand-body { display: grid; gap: 14px; max-width: 38em; }
+.brand-body h2 { font-size: var(--t-h2); }
+.brand-body .kicker { color: #9A6B00; }
+@media (max-width: 800px) { .brand .wrap { grid-template-columns: 1fr; } }
+
+/* History */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; }
+.timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 1px; background: var(--line); }
+.timeline li { position: relative; padding: 32px 20px 0 0; display: grid; gap: 6px; align-content: start; }
+.timeline li::before { content: ""; position: absolute; top: 0; left: 0; width: 15px; height: 15px; border-radius: 50%; background: linear-gradient(160deg, #FFFFFF, #B9C0C9); box-shadow: 0 0 0 1px rgba(20,25,32,.2); }
+.timeline li:last-child::before { background: var(--accent); box-shadow: none; }
+.timeline .year { font-size: 1.4rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .timeline { grid-template-columns: 1fr; padding-left: 28px; }
+  .timeline::before { left: 7px; right: auto; top: 0; bottom: 0; width: 1px; height: auto; }
+  .timeline li { padding: 0 0 28px 0; }
+  .timeline li::before { left: -28px; top: 6px; }
+}
+.partners { margin-top: clamp(56px, 7vw, 96px); display: grid; gap: 20px; }
+.partners h3 { font-size: 1rem; font-weight: 600; color: var(--ink-2); }
+.logo-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.logo-slot { aspect-ratio: 5 / 2; border: 1px dashed var(--line); border-radius: 12px; display: grid; place-items: center; color: var(--ink-3); font-size: var(--t-small); }
+@media (max-width: 760px) { .logo-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Contact */
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 88px); padding-block: clamp(72px, 9vw, 128px); }
+.contact-info { display: grid; gap: 28px; align-content: start; }
+.contact-info h2 { font-size: var(--t-h2); }
+.contact-info > p { color: var(--ink-2); }
+.facts { display: grid; margin: 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--ink-3); font-size: var(--t-small); padding-top: 3px; }
+.facts dd { margin: 0; }
+.facts .maps { display: flex; gap: 14px; margin-top: 6px; font-size: var(--t-small); }
+.facts .maps a { color: var(--accent-text); font-weight: 600; }
+form.inquiry { background: var(--raised); border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 3vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 18px; box-shadow: 0 30px 60px -40px rgba(20, 25, 32, .35); }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: var(--t-small); font-weight: 500; color: var(--ink-2); }
+.field input, .field select, .field textarea {
+  font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; width: 100%;
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
+.consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: var(--t-small); color: var(--ink-2); }
+.consent input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); }
+.form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.form-status { font-size: var(--t-small); color: var(--ink-2); }
+@media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { form.inquiry { grid-template-columns: 1fr; } }
+
+/* Photo viewer: any instrument photo opens large; click the photo again to look closer at the engraving */
+.zoomable { cursor: zoom-in; }
+button.item-photo, .slides-zoom { display: block; width: 100%; padding: 0; border: 0; font: inherit; color: inherit; cursor: zoom-in; }
+.slides-zoom { position: absolute; inset: 8% 6% auto; aspect-ratio: 3 / 1.8; width: auto; background: transparent; border-radius: 24px; }
+#viewer { width: min(1180px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 32px); padding: 0; border: 0; background: transparent; overflow: visible; color: var(--ink); }
+#viewer::backdrop { background: rgba(12, 14, 17, .74); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.viewer-panel { position: relative; display: grid; border-radius: 22px; overflow: hidden; background: var(--raised); box-shadow: 0 40px 120px -30px rgba(0, 0, 0, .6); }
+/* Full panel width; height follows the photos' 3:2 but never pushes the bar off screen */
+.viewer-stage { position: relative; width: 100%; height: min(calc(100vh - 150px), calc(min(1180px, 100vw - 32px) * 2 / 3)); overflow: hidden; cursor: zoom-in; }
+.viewer-stage img { width: 100%; height: 100%; object-fit: contain; transform-origin: 50% 50%; transition: transform .45s cubic-bezier(.2,.7,.1,1); }
+.viewer-stage.blend img { mix-blend-mode: multiply; }
+.viewer-stage.zoomed { cursor: zoom-out; }
+.viewer-stage.zoomed img { transform: scale(2.4); transition-duration: .3s; }
+.viewer-bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 16px 20px 18px 24px; border-top: 1px solid var(--line); }
+.viewer-count { font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.viewer-name { display: grid; min-width: 0; }
+.viewer-name b { font-weight: 600; }
+.viewer-name span { font-size: var(--t-small); color: var(--ink-3); }
+.viewer-hint { font-size: .78rem; color: var(--ink-3); align-self: center; margin-right: 6px; }
+.viewer-nav { display: flex; gap: 6px; }
+.viewer-close { position: absolute; top: 14px; right: 14px; z-index: 2; }
+.viewer-panel .slide-btn { background: color-mix(in srgb, var(--raised) 80%, transparent); }
+@media (prefers-reduced-motion: reduce) { .viewer-stage img { transition: none; } }
+@media (max-width: 600px) { .viewer-hint { display: none; } }
+
+/* Bilingual: Korean first, English right under it in a quieter voice. Korean headings are set in phrase
+   chunks (.nw) so a line never breaks inside a phrase such as "세 가지". */
+.nw { white-space: nowrap; }
+.h-en { display: block; margin-top: .55em; font-size: clamp(1.05rem, .92rem + .45vw, 1.3rem); color: var(--ink-3); font-weight: 400; letter-spacing: -0.01em; line-height: 1.4; }
+.en-p { display: block; color: var(--ink-3); font-size: .94em; margin-top: .35em; }
+.kicker [lang="en"] { font-weight: 400; margin-left: .5em; }
+.nav a { display: grid; justify-items: center; gap: 1px; line-height: 1.25; padding: .4em .85em; border-radius: 14px; }
+.nav a small { font-size: .68rem; color: var(--ink-3); font-weight: 400; letter-spacing: .02em; }
+.btn { flex-direction: column; gap: 3px; min-height: 56px; line-height: 1.1; }
+.btn small { font-size: .72rem; font-weight: 500; opacity: .85; letter-spacing: .01em; }
+.site-header .btn { min-height: 46px; }
+.hero h1 .hero-en { margin-top: 18px; font-size: clamp(1.15rem, .9rem + .8vw, 1.55rem); color: var(--ink-2); font-weight: 400; letter-spacing: -0.015em; line-height: 1.35; }
+.hero-meta [lang="en"] { color: var(--ink-3); font-weight: 400; }
+.matrix thead small, .matrix em, .matrix .none em { display: block; font-style: normal; font-weight: 400; font-size: .82rem; color: var(--ink-3); }
+.tag i { font-style: normal; color: var(--ink-3); margin-left: .3em; }
+.instruments li span:last-child { display: grid; justify-items: end; text-align: right; }
+.instruments li small { font-size: .74rem; color: var(--ink-3); }
+.text-link [lang="en"] { font-weight: 400; margin-left: .45em; }
+.h3-en { display: block; font-size: .5em; font-weight: 400; color: var(--ink-3); letter-spacing: -0.005em; margin-top: .35em; }
+.featured .h-en, .featured .en-p, .featured .kicker [lang="en"] { color: var(--on-graphite-2); }
+.figures dt small, .pillar h3 small { display: block; font-weight: 400; color: var(--ink-3); font-size: .8rem; }
+.partners h3 small, .field label small, .facts dt small { font-weight: 400; color: var(--ink-3); margin-left: .35em; }
+.facts dt small { display: block; margin-left: 0; }
+.consent small { display: block; color: var(--ink-3); }
+.leader .role [lang="en"] { margin-left: .4em; color: #6E7681; }
+.step em { font-style: normal; font-size: .82em; opacity: .7; }
+.item-en { font-size: .82rem; color: var(--ink-3); }
+.contact-info .section-head { margin-bottom: 0; }
+
+/* Language switch: KO+EN (default), 한국어, EN. The choice sits on <html data-lang>; every text carries
+   lang="ko" or lang="en", and .keep stays in all modes. In English-only mode the English lines take over
+   the size and weight the Korean lines had. */
+.lang-switch { display: flex; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--ink) 5%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent); }
+.lang-switch button { font: 600 .78rem/1 var(--font); color: var(--ink-2); background: transparent; border: 0; border-radius: 999px; padding: .62em .85em; cursor: pointer; letter-spacing: .01em; transition: background-color .15s, color .15s, box-shadow .15s; }
+.lang-switch button:hover { color: var(--ink); }
+.lang-switch button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(20, 25, 32, .16); }
+@media (max-width: 1120px) { .lang-switch { margin-left: auto; } .site-header .btn { margin-left: 0; } }
+:root[data-lang="ko"] [lang="en"]:not(.keep) { display: none !important; }
+:root[data-lang="en"] [lang="ko"]:not(.keep) { display: none !important; }
+:root[data-lang="en"] :is(.h-en, .h3-en, .en-p) { font-size: inherit; font-weight: inherit; color: inherit; letter-spacing: inherit; margin-top: 0; }
+:root[data-lang="en"] :is(small, em, i)[lang="en"] { font-size: inherit; font-weight: inherit; color: inherit; opacity: 1; margin-left: 0; }
+:root[data-lang="en"] :is(.kicker, .text-link, .leader .role) [lang="en"] { margin-left: 0; font-weight: inherit; color: inherit; }
+:root[data-lang="en"] .hero-meta [lang="en"] { color: var(--ink); font-weight: 600; }
+:root[data-lang="en"] .item-en { font-size: 1.02rem; font-weight: 600; color: var(--ink); }
+:root[data-lang="en"] .hero h1 .hero-en { margin-top: 0; font-size: .86em; /* English runs longer than the Korean lines it replaces */ line-height: inherit; letter-spacing: -0.04em; }
+:root[data-lang="en"] .hero h1 .hero-en > span { display: block; background: var(--type-metal); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .05em; }
+:root[data-lang="en"] .hero h1 .hero-en .en-b { font-weight: 300; }
+
+/* Resource library: the catalogs shown as bound volumes on a graphite shelf */
+.resources { color: var(--on-graphite); background: radial-gradient(70% 90% at 50% 0%, var(--graphite-hi) 0%, var(--graphite) 72%); padding-block: clamp(80px, 9vw, 128px); }
+.resources .kicker, .resources .kicker [lang="en"], .resources .section-head p, .resources .en-p, .resources .h-en, .resources .h3-en { color: var(--on-graphite-2); }
+.resources h2 { color: var(--on-graphite); }
+.resources .section-head { margin-inline: auto; text-align: center; justify-items: center; }
+.tomes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 48px); perspective: 1400px; }
+.tome { display: grid; gap: 22px; align-content: start; }
+.tome-cover {
+  position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 4px 12px 12px 4px; text-decoration: none; color: #fff; background: #1C2028;
+  box-shadow: inset 7px 0 10px -6px rgba(0, 0, 0, .75), 0 34px 50px -30px rgba(0, 0, 0, .95);
+  transform-origin: left center; transition: transform .55s cubic-bezier(.2,.7,.1,1), box-shadow .55s;
+}
+.tome-cover > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tome-cover::before { content: ""; position: absolute; inset: 0; z-index: 1; box-shadow: inset 9px 0 12px -7px rgba(0, 0, 0, .8); background: linear-gradient(180deg, rgba(10, 12, 15, .55) 0%, transparent 30%, transparent 55%, rgba(10, 12, 15, .9) 100%); }
+.tome-cover::after { /* light catching the cover as it opens */
+  content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, .28) 50%, transparent 62%); transform: translateX(-120%); transition: transform 1s cubic-bezier(.2,.7,.1,1);
+}
+.tome-cover:hover, .tome-cover:focus-visible { transform: rotateY(-14deg) translateY(-6px); box-shadow: inset 7px 0 10px -6px rgba(0, 0, 0, .75), 24px 40px 56px -28px rgba(0, 0, 0, .95); }
+.tome-cover:hover::after { transform: translateX(120%); }
+.tome-logo { position: absolute; z-index: 2; top: 20px; left: 26px; }
+.tome-logo img { height: 26px; width: auto; }
+.tome-title { position: absolute; z-index: 2; left: 26px; right: 20px; bottom: 22px; font-size: 1.35rem; line-height: 1.2; letter-spacing: -0.02em; }
+.tome-title b { display: block; font-weight: 600; }
+.tome-title b[lang="en"] { margin-top: 4px; font-size: .78rem; font-weight: 400; letter-spacing: .02em; color: #C7CDD6; }
+:root[data-lang="en"] .tome-title b[lang="en"] { margin-top: 0; font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; color: #fff; }
+.tome-body { display: grid; gap: 10px; justify-items: start; }
+.tome-body h3 { font-size: 1.1rem; font-weight: 600; }
+.tome-meta { font-size: var(--t-small); color: var(--on-graphite-2); font-variant-numeric: tabular-nums; }
+.tome-body .btn { margin-top: 6px; }
+.resources-note { margin-top: 40px; text-align: center; font-size: var(--t-small); }
+@media (prefers-reduced-motion: reduce) { .tome-cover, .tome-cover::after { transition: none; } .tome-cover:hover { transform: none; } }
+@media (max-width: 860px) { .tomes { grid-template-columns: 1fr; max-width: 360px; margin-inline: auto; } }
+
+footer { background: var(--graphite); color: var(--on-graphite-2); font-size: var(--t-small); }
+footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; justify-content: space-between; padding-block: 40px; }
+.footer-logo { height: 30px; width: auto; }
+footer b { color: var(--on-graphite); font-weight: 600; }
+footer address { font-style: normal; display: grid; gap: 2px; text-align: right; }
+</style>
+<link rel="stylesheet" href="css/live.css">
+</head>
+<body>
+<p class="review"><span lang="ko">검토용 페이지입니다. 내용은 확정되지 않았습니다.</span> <span lang="en">Review draft. Content is not final.</span></p><!-- 검토용: 정식 공개 때 삭제 -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="엠디앤컴퍼니 처음으로 / MD&amp;Company home"><img src="img/logo.png" alt="MD&amp;company 엠디앤컴퍼니" width="480" height="113"></a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴 / Main menu">
+      <a href="#products"><span lang="ko">제품군</span><small lang="en">Products</small></a>
+      <a href="#procedure"><span class="keep">eX TLIF</span><small lang="en">Fusion set</small></a>
+      <a href="#catalog"><span lang="ko">기구 카탈로그</span><small lang="en">Catalog</small></a>
+      <a href="#resources"><span lang="ko">자료실</span><small lang="en">Resources</small></a>
+      <a href="#news" id="nav-news" hidden><span lang="ko">소식</span><small lang="en">News</small></a>
+      <a href="#about"><span lang="ko">회사 소개</span><small lang="en">Company</small></a>
+      <a href="#contact"><span lang="ko">문의·위치</span><small lang="en">Contact</small></a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="언어 선택 / Language" id="lang-switch">
+      <button type="button" data-set-lang="both" aria-pressed="false">KO+EN</button>
+      <button type="button" data-set-lang="ko" aria-pressed="true" lang="ko" class="keep">한국어</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" lang="en" class="keep">EN</button>
+    </div>
+    <a class="btn btn-primary" href="#contact"><span lang="ko">제품 문의</span><small lang="en">Inquiry</small></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg><span lang="ko">메뉴</span> <span lang="en">Menu</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas class="silver" id="silver" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>
+          <span class="line light metal" lang="ko">척추 내시경 수술을 위한</span>
+          <span class="line metal" lang="ko">정밀한 기구 솔루션</span>
+          <span class="line hero-en" lang="en"><span class="en-a">Precision instruments</span> <span class="en-b">for endoscopic spine surgery</span></span>
+        </h1>
+        <div class="hero-lead">
+          <p lang="ko">엠디앤컴퍼니는 양방향·단방향 척추 내시경의 <span class="nw">감압술과 유합술에</span> 쓰는 <span class="nw">수술 기구를</span> 공급합니다.</p>
+          <p class="en-p" lang="en">MD&amp;Company supplies surgical instruments for Dual Portal and One Portal endoscopic spine decompression and fusion.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact"><span lang="ko">카탈로그 요청하기</span><small lang="en">Request a catalog</small></a>
+          <a class="btn btn-steel" href="#procedure"><span lang="ko">eX TLIF 세트 보기</span><small lang="en">View the eX TLIF set</small></a>
+        </div>
+        <div class="hero-meta" aria-label="지원하는 수술 접근법 / Supported approaches">
+          <span><b>Dual Portal</b> <span lang="ko">양방향</span> (UBE)</span>
+          <span><b>One Portal</b> <span lang="ko">단방향</span></span>
+          <span><b lang="ko">감압술부터 유합술까지</b> <span lang="en">Decompression to fusion</span></span>
+        </div>
+      </div>
+      <figure class="hero-object" id="hero-object" aria-roledescription="carousel" aria-label="대표 기구 / Featured instruments">
+        <div class="slides" id="slides" data-index="0">
+          <img class="slide is-current" src="img/products/cage-guide-assembled.jpg" alt="eX Cage Guide" width="2000" height="1333" style="--r:-6deg;--s:1.18">
+        </div>
+        <button class="slides-zoom" type="button" id="slides-zoom" aria-label="지금 보이는 기구 크게 보기 / Enlarge this instrument"></button>
+        <figcaption class="slide-bar-wrap">
+          <span class="slide-track"><i id="slide-bar"></i></span>
+          <span class="slide-info">
+            <span class="slide-count" id="slide-count">01 / 12</span>
+            <span class="slide-label" id="slide-label" aria-live="polite"><b>eX Cage Guide</b><span>eX Ca 20-01, eX Di 20-02</span></span>
+            <span class="slide-ctrl">
+              <button class="slide-btn" type="button" id="slide-prev" aria-label="이전 기구 / Previous"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3 5 8l5 5"/></svg></button>
+              <button class="slide-btn" type="button" id="slide-pause" aria-label="자동 넘김 일시정지 / Pause" aria-pressed="false"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor"><rect x="4" y="3" width="2.6" height="10" rx=".6"/><rect x="9.4" y="3" width="2.6" height="10" rx=".6"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor"><path d="M5 3.2v9.6c0 .5.5.8.9.5l7.2-4.8c.4-.3.4-.8 0-1L5.9 2.7C5.5 2.4 5 2.7 5 3.2Z"/></svg></button>
+              <button class="slide-btn" type="button" id="slide-next" aria-label="다음 기구 / Next"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m6 3 5 5-5 5"/></svg></button>
+            </span>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="ko">제품 라인</span> <span lang="en">Product lines</span></span>
+        <h2><span lang="ko"><span class="nw">접근법과 술식에 맞춘</span> <span class="nw">세 가지 기구 라인</span></span><span class="h-en" lang="en">Three instrument lines, matched to approach and procedure</span></h2>
+      </div>
+
+      <div class="lines">
+        <article class="line" id="line-dual-decomp">
+          <div class="line-photo stage"><img class="zoomable" data-zoom="photo" data-name="Dual Portal Scope / Sheath" data-code="Catalog p.2" src="img/catalog/dd-scope-sheath.jpg" alt="Dual Portal 스코프와 시스 세트" width="1600" height="1067"></div>
+          <div class="line-body">
+            <div class="tags"><span class="tag">Dual Portal</span><span class="tag"><span lang="ko">감압술</span> <i lang="en">Decompression</i></span></div>
+            <h3><span lang="ko">양방향 척추 내시경 감압술 기구</span><span class="h3-en" lang="en">Dual Portal Endoscopic Spine Decompression Surgery Instruments</span></h3>
+            <ul class="instruments">
+              <li><span>Scope / Sheath</span><span><span lang="ko">시야 확보</span><small lang="en">Visualization</small></span></li>
+              <li><span>Rotatory Kerrison Punch</span><span><span lang="ko">골 절제</span><small lang="en">Bone resection</small></span></li>
+              <li><span>Pituitary Forceps / Box Cutter</span><span><span lang="ko">조직 제거</span><small lang="en">Tissue removal</small></span></li>
+              <li><span>Serial Dilator</span><span><span lang="ko">단계적 확장</span><small lang="en">Sequential dilation</small></span></li>
+              <li><span>Working Cannula</span><span><span lang="ko">작업 통로</span><small lang="en">Working channel</small></span></li>
+              <li><span>Endo Arm, Drape, Dual Portal Tray</span><span><span lang="ko">보조 장비</span><small lang="en">Support equipment</small></span></li>
+            </ul>
+            <span class="line-links"><a class="text-link" href="#catalog" data-open-line="dd"><span lang="ko">기구 23종 모두 보기</span> <span lang="en">See all 23</span></a><a class="text-link" href="#contact" data-product="dual-decomp"><span lang="ko">카탈로그 요청</span> <span lang="en">Request the catalog</span></a></span>
+          </div>
+        </article>
+        <article class="line" id="line-dual-fusion">
+          <div class="line-photo stage"><img class="zoomable" data-zoom="photo" data-name="eX TLIF Cage Guide" data-code="Catalog p.2" src="img/catalog/uf-ex-tlif-cage-guide.jpg" alt="eX Cage Guide와 eX Cage Dilator" width="2000" height="1333"></div>
+          <div class="line-body">
+            <div class="tags"><span class="tag">Dual Portal (UBE)</span><span class="tag"><span lang="ko">유합술</span> <i lang="en">Fusion</i></span></div>
+            <h3><span lang="ko">양방향 척추 내시경 유합술 기구</span><span class="h3-en" lang="en">Dual Portal Endoscopic Spine Fusion Surgery Instruments</span></h3>
+            <ul class="instruments">
+              <li><span>eX TLIF Cage Guide</span><span><span lang="ko">케이지 삽입 유도</span><small lang="en">Cage insertion guide</small></span></li>
+              <li><span>Harrison Glider &amp; Dilator</span><span><span lang="ko">대표 제품</span><small lang="en">Featured</small></span></li>
+              <li><span>Osteotome (Chisel I, P-Chisel II)</span><span><span lang="ko">골 절삭</span><small lang="en">Osteotomy</small></span></li>
+              <li><span>Prep Elevator, Dissector, Reamer</span><span><span lang="ko">종판 처리</span><small lang="en">Endplate preparation</small></span></li>
+              <li><span>Cage Impactor</span><span><span lang="ko">케이지 삽입</span><small lang="en">Cage insertion</small></span></li>
+              <li><span>Bone Cutter / Disc Remover</span><span><span lang="ko">디스크 제거</span><small lang="en">Disc removal</small></span></li>
+            </ul>
+            <span class="line-links"><a class="text-link" href="#catalog" data-open-line="uf"><span lang="ko">기구 14종 모두 보기</span> <span lang="en">See all 14</span></a><a class="text-link" href="#procedure"><span lang="ko">eX TLIF 세트 보기</span> <span lang="en">See the eX TLIF set</span></a></span>
+          </div>
+        </article>
+        <article class="line" id="line-one-fusion">
+          <div class="line-photo stage"><img class="zoomable" data-zoom="photo" data-name="Harrison Glider &amp; Dilator" data-code="Catalog p.4" src="img/catalog/of-harrison-set.jpg" alt="One Portal용 Harrison Glider와 Dilator 세트" width="1600" height="1067"></div>
+          <div class="line-body">
+            <div class="tags"><span class="tag">One Portal</span><span class="tag"><span lang="ko">유합술</span> <i lang="en">Fusion</i></span></div>
+            <h3><span lang="ko">단방향 척추 내시경 유합술 기구</span><span class="h3-en" lang="en">One Portal Fusion Instruments</span></h3>
+            <ul class="instruments">
+              <li><span>Uniportal Fusion Set</span><span><span lang="ko">트레이 세트</span><small lang="en">Tray set</small></span></li>
+              <li><span>Harrison Glider &amp; Dilator</span><span><span lang="ko">대표 제품</span><small lang="en">Featured</small></span></li>
+              <li><span>Endo Rotatory K-Punch</span><span><span lang="ko">골 절제</span><small lang="en">Bone resection</small></span></li>
+              <li><span>Endo Chisel and Inner Sleeve</span><span><span lang="ko">골 절삭</span><small lang="en">Osteotomy</small></span></li>
+              <li><span>Prep Reamer</span><span><span lang="ko">종판 처리</span><small lang="en">Endplate preparation</small></span></li>
+              <li><span>Endo Cutting Forcep</span><span><span lang="ko">조직 절제</span><small lang="en">Tissue cutting</small></span></li>
+            </ul>
+            <span class="line-links"><a class="text-link" href="#catalog" data-open-line="of"><span lang="ko">기구 14종 모두 보기</span> <span lang="en">See all 14</span></a><a class="text-link" href="#contact" data-product="one-fusion"><span lang="ko">카탈로그 요청</span> <span lang="en">Request the catalog</span></a></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section procedure" id="procedure">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="ko">eX TLIF 기구 세트</span> <span lang="en">eX TLIF instrument set</span></span>
+        <h2><span lang="ko"><span class="nw">양방향 유합술을 위한</span> <span class="nw">eX TLIF 기구 세트</span></span><span class="h-en" lang="en">The eX TLIF set for Dual Portal fusion</span></h2>
+        <p><span lang="ko">세트에 들어 있는 기구를 네 묶음으로 보여 드립니다.</span><span class="en-p" lang="en">The instruments in the set, in four groups.</span></p>
+      </div>
+      <div class="proc" id="proc">
+        <div class="proc-list">
+          <article class="proc-step" data-img="0">
+            <div class="proc-text">
+              <span class="proc-num">01 / 04</span>
+              <h3><span lang="ko">종판 처리</span><span class="h3-en" lang="en">Endplate preparation</span></h3>
+              <p lang="ko">팁에 깊이 눈금 20, 25, 30, 35가 새겨져 있습니다.</p>
+              <p class="en-p" lang="en">Depth marks on the tip: 20, 25, 30, 35.</p>
+              <div class="proc-tools"><span>LT Shaver 9×11</span></div>
+            </div>
+            <div class="proc-img plate"><img class="zoomable" data-zoom="white" data-group="proc" data-name="LT Shaver 9×11" src="img/products/lt-shaver.jpg" alt="LT Shaver 9×11" width="2000" height="1333" style="--zoom:1.15"></div>
+          </article>
+          <article class="proc-step" data-img="1">
+            <div class="proc-text">
+              <span class="proc-num">02 / 04</span>
+              <h3><span lang="ko">트라이얼</span><span class="h3-en" lang="en">Trialing</span></h3>
+              <p lang="ko">Trial과 전용 Holder, Remover로 구성됩니다.</p>
+              <p class="en-p" lang="en">A trial with its own holder and remover.</p>
+              <div class="proc-tools"><span>eX Trial 45-09</span><span>Trial Holder 2070-2010</span><span>Trial Remover 2070-2011</span></div>
+            </div>
+            <div class="proc-img plate"><img class="zoomable" data-zoom="white" data-group="proc" data-name="eX Trial 45-09" src="img/products/trial.jpg" alt="eX Trial 45-09" width="2000" height="1333" style="--zoom:1.6"></div>
+          </article>
+          <article class="proc-step" data-img="2">
+            <div class="proc-text">
+              <span class="proc-num">03 / 04</span>
+              <h3><span lang="ko">케이지 삽입</span><span class="h3-en" lang="en">Cage insertion</span></h3>
+              <p lang="ko">Cage Guide, Impactor, Wing Guard와 Interbody Cage로 구성됩니다.</p>
+              <p class="en-p" lang="en">Cage Guide, Impactor, Wing Guard and Interbody Cage.</p>
+              <div class="proc-tools"><span>eX Cage Guide</span><span>Cage Impactor #11</span><span>Cage Wing Guard</span><span>Interbody Cage</span></div>
+            </div>
+            <div class="proc-img plate"><img class="zoomable" data-zoom="white" data-group="proc" data-name="Interbody Cage 6D, LT45" src="img/products/cages.jpg" alt="Interbody Cage 6D, LT45" width="2000" height="1333" style="--zoom:1.35"></div>
+          </article>
+          <article class="proc-step" data-img="3">
+            <div class="proc-text">
+              <span class="proc-num">04 / 04</span>
+              <h3><span lang="ko">골이식</span><span class="h3-en" lang="en">Bone grafting</span></h3>
+              <p lang="ko">Bone Packing Block과 Bone Impactor로 구성됩니다.</p>
+              <p class="en-p" lang="en">Bone Packing Block and Bone Impactor.</p>
+              <div class="proc-tools"><span>Bone Packing Block eXB2008</span><span>Bone Impactor 0901-3004</span></div>
+            </div>
+            <div class="proc-img plate"><img class="zoomable" data-zoom="white" data-group="proc" data-name="Bone Packing Block eXB2008" src="img/products/bone-packing-block.jpg" alt="Bone Packing Block eXB2008" width="2000" height="1333" style="--zoom:1.5"></div>
+          </article>
+        </div>
+        <div class="proc-stage" aria-hidden="true">
+          <div class="proc-frame plate" id="proc-frame"></div>
+          <div class="proc-rail" id="proc-rail"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="ko">기구 카탈로그</span> <span lang="en">Instrument catalog</span></span>
+        <h2><span lang="ko">이름으로 찾는 기구 카탈로그</span><span class="h-en" lang="en">Find an instrument by name</span></h2>
+        <p><span lang="ko">라인을 고르면 <span class="nw">그 라인의 기구만</span> 보여 줍니다. 사진을 누르면 크게 볼 수 있습니다.</span><span class="en-p" lang="en">Choose a line to see its instruments. Click any photo to see it large.</span></p>
+      </div>
+      <div class="line-tabs" role="tablist" aria-label="제품 라인 / Product line" id="line-tabs"></div>
+      <div class="find"><input type="search" id="find" aria-label="기구 이름이나 번호 검색 / Search by name or code" data-ph-ko="기구 이름이나 번호 검색" data-ph-en="Search by name or code"></div>
+      <div class="steps" role="group" aria-label="수술 단계로 거르기 / Filter by step" id="steps"></div>
+      <div class="grid" id="grid"></div>
+      <p class="catalog-note" id="none" role="status" hidden></p>
+      <button class="btn btn-steel more" id="more" type="button"></button>
+    </div>
+  </section>
+
+  <section class="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="featured-photo stage"><img class="zoomable" data-zoom="photo" data-name="Harrison Glider &amp; Dilator" src="img/catalog/of-harrison-set.jpg" alt="크기별로 정렬된 Harrison Glider와 Dilator 세트" width="1500" height="1000"></div>
+      <div class="featured-body">
+        <span class="kicker"><span lang="ko">대표 제품</span> <span lang="en">Featured product</span></span>
+        <h2 id="featured-title">Harrison Glider &amp; Dilator</h2>
+        <div>
+          <p lang="ko"><span class="nw">양방향과 단방향 유합술</span> <span class="nw">라인에 모두 들어가는</span> 기구입니다.</p>
+          <p class="en-p" lang="en">Part of both the Dual Portal and the One Portal fusion lines.</p>
+        </div>
+        <p data-site="harrison" hidden></p>
+        <a class="btn btn-primary" href="#contact" data-product="dual-fusion" style="justify-self:start"><span lang="ko">데모 요청하기</span><small lang="en">Request a demo</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" hidden>
+    <div class="wrap"><div class="section-head"><h2><span lang="ko">회사 소식</span><span class="h-en" lang="en">Company news</span></h2></div><ol class="news" id="news-list"></ol></div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="kicker"><span lang="ko">회사 소개</span> <span lang="en">About us</span></span>
+          <h2><span lang="ko"><span class="nw">척추 내시경 수술 기구를</span> <span class="nw">전문으로 다룹니다</span></span><span class="h-en" lang="en">Focused on endoscopic spine instruments</span></h2>
+        </div>
+        <div class="about-side">
+          <p class="about-intro" data-site="about"><span lang="ko">양방향과 단방향 척추 내시경 수술에 필요한 기구를 병원에 공급합니다. 감압술 기구부터 유합술 세트까지 제품군별 카탈로그를 갖추고 있습니다.</span><span class="en-p" lang="en">We supply hospitals with instruments for dual portal and one portal endoscopic spine surgery, from decompression tools to complete fusion sets, with a catalog for each line.</span></p>
+          <div class="leaders">
+        <div class="leader plate"><span class="role"><span lang="ko">대표</span> <span lang="en">President</span></span><span class="name">전지운</span><span class="en">WILLIAM CHUN JIWOON</span></div>
+        <div class="leader plate"><span class="role"><span lang="ko">대표이사</span> <span lang="en">CEO</span></span><span class="name">박진희</span><span class="en">JINHEE PARK</span></div>
+          </div>
+        </div>
+      </div>
+      <blockquote class="greeting" data-wrap="greeting" hidden><p data-site="greeting"></p></blockquote>
+    </div>
+  </section>
+
+  <section class="brand" id="brand" data-wrap="brand" hidden aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="brand-mark"><img src="img/smedion.png" alt="S-MEDiOn 로고" width="480" height="327"></div>
+      <div class="brand-body">
+        <span class="kicker"><span lang="ko">브랜드</span> <span lang="en">Brand</span></span>
+        <h2 id="brand-title">S-MEDiOn</h2>
+        <p data-site="brand"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="history" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="ko">연혁</span> <span lang="en">History</span></span>
+        <h2><span lang="ko">엠디앤컴퍼니가 걸어온 길</span><span class="h-en" lang="en">Our path so far</span></h2>
+      </div>
+      <ol class="timeline" id="hist-list"></ol>
+    </div>
+  </section>
+
+  <section class="resources" id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="ko">자료실</span> <span lang="en">Resource library</span></span>
+        <h2 id="resources-title"><span lang="ko"><span class="nw">수술실에 들어가기 전에</span> <span class="nw">기구를 먼저 살펴보세요</span></span><span class="h-en" lang="en">Study the instruments before they reach the OR</span></h2>
+        <p><span lang="ko">필요한 카탈로그를 요청해 주세요. <span class="nw">담당자가 확인한 뒤</span> PDF를 보내 드립니다.</span><span class="en-p" lang="en">Request the catalog you need. Our team will review it and send you the PDF.</span></p>
+      </div>
+      <div class="tomes">
+        <article class="tome">
+          <a class="tome-cover" href="#contact" data-product="dual-decomp" aria-label="Dual Portal Decompression: request the catalog">
+            <img src="img/catalog/dd-pituitary-micro.jpg" alt="" width="1500" height="1000" loading="lazy">
+            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
+            <span class="tome-title"><b lang="ko">Dual Portal 감압술</b><b lang="en">Dual Portal Decompression</b></span>
+          </a>
+          <div class="tome-body">
+            <h3><span lang="ko">양방향 척추 내시경 감압술 기구</span><span class="h3-en" lang="en">Dual Portal Decompression Instruments</span></h3>
+            <p class="tome-meta">PDF, 28 pages</p>
+            <a class="btn btn-primary" href="#contact" data-product="dual-decomp"><span lang="ko">카탈로그 요청</span><small lang="en">Request this catalog</small></a>
+          </div>
+        </article>
+        <article class="tome">
+          <a class="tome-cover" href="#contact" data-product="dual-fusion" aria-label="Dual Portal Fusion (UBE): request the catalog">
+            <img src="img/catalog/uf-bone-cutter.jpg" alt="" width="1500" height="1000" loading="lazy">
+            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
+            <span class="tome-title"><b lang="ko">Dual Portal 유합술</b><b lang="en">Dual Portal Fusion (UBE)</b></span>
+          </a>
+          <div class="tome-body">
+            <h3><span lang="ko">양방향 척추 내시경 유합술 기구</span><span class="h3-en" lang="en">Dual Portal Fusion Instruments</span></h3>
+            <p class="tome-meta">PDF, 18 pages</p>
+            <a class="btn btn-primary" href="#contact" data-product="dual-fusion"><span lang="ko">카탈로그 요청</span><small lang="en">Request this catalog</small></a>
+          </div>
+        </article>
+        <article class="tome">
+          <a class="tome-cover" href="#contact" data-product="one-fusion" aria-label="One Portal Fusion: request the catalog">
+            <img src="img/catalog/of-harrison-double.jpg" alt="" width="1500" height="1000" loading="lazy">
+            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
+            <span class="tome-title"><b lang="ko">One Portal 유합술</b><b lang="en">One Portal Fusion</b></span>
+          </a>
+          <div class="tome-body">
+            <h3><span lang="ko">단방향 척추 내시경 유합술 기구</span><span class="h3-en" lang="en">One Portal Fusion Instruments</span></h3>
+            <p class="tome-meta">PDF, 18 pages</p>
+            <a class="btn btn-primary" href="#contact" data-product="one-fusion"><span lang="ko">카탈로그 요청</span><small lang="en">Request this catalog</small></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap faq"><div class="section-head"><h2><span lang="ko">자주 묻는 질문</span><span class="h-en" lang="en">Questions</span></h2></div>
+    <div><details><summary><span lang="ko">어떤 수술에 쓰는 기구를 공급하나요?</span><span class="h3-en" lang="en">Which procedures do the instruments cover?</span></summary><p><span lang="ko">양방향(UBE) 척추 내시경 감압술과 유합술, 단방향 척추 내시경 유합술에 쓰는 기구를 공급합니다.</span><span class="en-p" lang="en">Dual portal (UBE) endoscopic decompression and fusion, and one portal endoscopic fusion.</span></p></details>
+    <details><summary><span lang="ko">카탈로그는 어떻게 받나요?</span><span class="h3-en" lang="en">How do I get a catalog?</span></summary><p><span lang="ko">아래 문의 양식에서 관심 제품을 고르고 보내 주세요. 담당자가 확인한 뒤 PDF를 보내 드립니다.</span><span class="en-p" lang="en">Choose a product line in the form below. Our team will review your request and send the PDF.</span></p></details>
+    <details><summary><span lang="ko">eX TLIF 세트에는 무엇이 들어 있나요?</span><span class="h3-en" lang="en">What does the eX TLIF set include?</span></summary><p><span lang="ko">LT Shaver, eX Trial, eX Cage Guide, Cage Impactor, Bone Packing Block 등이 있습니다. 자세한 목록은 카탈로그의 eX TLIF 세트에서 볼 수 있습니다.</span><span class="en-p" lang="en">It includes the LT Shaver, eX Trial, eX Cage Guide, Cage Impactor and Bone Packing Block. See the eX TLIF set in the catalog for the list.</span></p></details></div></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-info">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="kicker"><span lang="ko">제품 문의</span> <span lang="en">Inquiry</span></span>
+          <h2><span lang="ko"><span class="nw">카탈로그, 데모, 견적을</span> <span class="nw">요청하세요</span></span><span class="h-en" lang="en">Request a catalog, a demo or a quote</span></h2>
+          <p data-site="reply" hidden></p>
+        </div>
+        <dl class="facts">
+          <div><dt><span lang="ko">주소</span> <small lang="en">Address</small></dt><dd><span lang="ko">서울특별시 종로구 삼봉로 81, 두산위브파빌리온 1103호 (수송동)</span>
+            <span class="en-p" lang="en">#1103 Doosan We’ve Pavilion, 81 Sambong-ro, Jongno-gu, Seoul, Republic of Korea</span>
+            <span class="maps"><a class="keep" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EB%B4%89%EB%A1%9C%2081" target="_blank" rel="noopener"><span lang="ko">네이버 지도</span><span lang="en">Naver Map</span></a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EB%B4%89%EB%A1%9C%2081" target="_blank" rel="noopener" lang="ko">카카오맵</a><a class="keep" href="https://www.google.com/maps/search/?api=1&amp;query=81+Sambong-ro+Jongno-gu+Seoul" target="_blank" rel="noopener" lang="en">Google Maps</a></span></dd></div>
+          <div id="fact-phone" hidden><dt><span lang="ko">전화</span> <small lang="en">Phone</small></dt><dd></dd></div>
+          <div id="fact-email" hidden><dt><span lang="ko">이메일</span> <small lang="en">Email</small></dt><dd></dd></div>
+          <div id="fact-transit" hidden><dt><span lang="ko">대중교통</span> <small lang="en">Getting here</small></dt><dd data-site="transit"></dd></div>
+        </dl>
+      </div>
+      <form class="inquiry" id="inquiry" novalidate>
+        <div class="field"><label for="f-name"><span lang="ko">이름</span> <small lang="en">Name</small></label><input id="f-name" maxlength="80" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-org"><span lang="ko">병원·소속</span> <small lang="en">Hospital or company</small></label><input id="f-org" maxlength="120" name="org" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email"><span lang="ko">이메일</span> <small lang="en">Email</small></label><input id="f-email" maxlength="160" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-tel"><span lang="ko">연락처</span> <small lang="en">Phone</small></label><input id="f-tel" maxlength="40" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="f-country"><span lang="ko">국가</span> <small lang="en">Country</small></label><input id="f-country" maxlength="60" name="country" autocomplete="country-name" data-ph-ko="예: 대한민국" data-ph-en="e.g. Germany" placeholder="예: 대한민국 / e.g. Germany"></div>
+        <div class="field full"><label for="f-product"><span lang="ko">관심 제품</span> <small lang="en">Product of interest</small></label>
+          <select id="f-product" name="product">
+            <option value="dual-decomp" data-ko="양방향 척추 내시경 감압술 기구" data-en="Dual Portal decompression">양방향 척추 내시경 감압술 기구 / Dual Portal decompression</option>
+            <option value="dual-fusion" data-ko="양방향 척추 내시경 유합술 기구 (eX TLIF)" data-en="Dual Portal fusion (eX TLIF)">양방향 척추 내시경 유합술 기구 (eX TLIF) / Dual Portal fusion</option>
+            <option value="one-fusion" data-ko="단방향 척추 내시경 유합술 기구" data-en="One Portal fusion">단방향 척추 내시경 유합술 기구 / One Portal fusion</option>
+            <option value="other" data-ko="기타" data-en="Other">기타 / Other</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-msg"><span lang="ko">문의 내용</span> <small lang="en">Message</small></label><textarea id="f-msg" maxlength="3000" name="message" data-ph-ko="필요한 자료(카탈로그, 데모, 견적)와 일정을 적어 주세요." data-ph-en="Tell us what you need (catalog, demo or quote) and when." placeholder="필요한 자료(카탈로그, 데모, 견적)와 일정을 적어 주세요. / Tell us what you need (catalog, demo or quote) and when."></textarea></div>
+        <p class="review-form field full"><span lang="ko">시험 중인 양식입니다. 실제 개인정보를 적지 마세요.</span> <span lang="en">This form is being tested. Please do not enter real personal information.</span></p><!-- 검토용: 정식 공개 때 삭제 -->
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="privacy field full"><p><span lang="ko">수집 항목: 이름, 소속, 이메일, 연락처, 국가, 문의 내용. 이용 목적: 문의 답변과 자료 발송. 보관 기간: <b data-retention="ko">문의 처리 완료 후 1년</b>. 동의하지 않을 수 있으며, 그 경우 이 양식으로 문의할 수 없습니다.</span> <span lang="en">We collect your name, organization, email, phone, country and message to answer your request and send materials. Retention: <b data-retention="en">one year after your inquiry is closed</b>. You may decline, but then this form cannot be used.</span></p></div>
+        <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" required> <span><span lang="ko">개인정보 수집·이용에 동의합니다 (필수)</span><small lang="en">I agree to the collection and use of my personal information (required)</small></span></label>
+        <div class="form-foot">
+          <button class="btn btn-primary" type="submit"><span lang="ko">문의 보내기</span><small lang="en">Send inquiry</small></button>
+          <span class="form-status" id="form-status" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<dialog id="viewer" aria-label="사진 크게 보기">
+  <div class="viewer-panel">
+    <button class="slide-btn viewer-close" type="button" id="viewer-close" aria-label="닫기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 4 8 8M12 4l-8 8"/></svg></button>
+    <div class="viewer-stage plate" id="viewer-stage"><img id="viewer-img" alt=""></div>
+    <div class="viewer-bar">
+      <span class="viewer-count" id="viewer-count"></span>
+      <span class="viewer-name"><b id="viewer-name"></b><span id="viewer-code"></span></span>
+      <span class="viewer-nav">
+        <span class="viewer-hint"><span lang="ko">사진을 누르면 확대돼요</span> <span lang="en">Click the photo to zoom</span></span>
+        <button class="slide-btn" type="button" id="viewer-prev" aria-label="이전 사진"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3 5 8l5 5"/></svg></button>
+        <button class="slide-btn" type="button" id="viewer-next" aria-label="다음 사진"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m6 3 5 5-5 5"/></svg></button>
+      </span>
+    </div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <img class="footer-logo" src="img/logo-light.png" alt="MD&amp;company 엠디앤컴퍼니" width="480" height="113">
+    <address><span lang="ko">서울특별시 종로구 삼봉로 81, 두산위브파빌리온 1103호</span><span lang="en">#1103 Doosan We’ve Pavilion, 81 Sambong-ro, Jongno-gu, Seoul, Korea</span><span id="legal"></span></address>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // 느린 기기와 데이터 절약 모드에서는 은빛 배경을 멈춘 그림으로 보여 줍니다
+  const stillSilver = reduceMotion || (navigator.deviceMemory || 8) <= 4 || (navigator.hardwareConcurrency || 8) <= 4 || !!navigator.connection?.saveData;
+
+  /* ---------- Language: ko, en or both ----------
+     The page opens in the browser language; a saved choice or #ko / #en in the link overrides that. */
+  const Lang = (() => {
+    const root = document.documentElement, KEY = 'mdn-lang', MODES = ['both', 'ko', 'en'];
+    const listeners = [];
+    let mode = (navigator.language || 'ko').startsWith('ko') ? 'ko' : 'en';
+    try { const saved = localStorage.getItem(KEY); if (MODES.includes(saved)) mode = saved; } catch (e) {}
+    const hash = location.hash.slice(1);
+    if (hash === 'ko' || hash === 'en') mode = hash;
+    function apply(m, save) {
+      mode = m;
+      root.dataset.lang = m;
+      root.lang = m === 'en' ? 'en' : 'ko';
+      document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === m)));
+      // Native controls can't hide half their text, so they get the right string instead
+      document.querySelectorAll('option[data-ko]').forEach(o => { o.textContent = pick(o.dataset.ko, o.dataset.en, ' / '); });
+      document.querySelectorAll('[data-ph-ko]').forEach(el => { el.placeholder = pick(el.dataset.phKo, el.dataset.phEn, ' / '); });
+      if (save) { try { localStorage.setItem(KEY, m); } catch (e) {} }
+      listeners.forEach(f => f(m));
+      if (window.ScrollTrigger) requestAnimationFrame(() => ScrollTrigger.refresh());
+    }
+    function pick(ko, en, sep = ' ') { return mode === 'ko' ? ko : mode === 'en' ? en : `${ko}${sep}${en}`; }
+    document.getElementById('lang-switch').addEventListener('click', e => {
+      const b = e.target.closest('[data-set-lang]');
+      if (b && b.dataset.setLang !== mode) apply(b.dataset.setLang, true);
+    });
+    apply(mode, false);
+    return { get mode() { return mode; }, on: f => listeners.push(f), pick };
+  })();
+  // An instrument's name and sub-line in the current language
+  function caption(it) {
+    const code = Lang.mode === 'ko' && it.codeKo ? it.codeKo : Lang.mode === 'en' && it.codeEn ? it.codeEn : it.code;
+    if (Lang.mode === 'en') return { name: it.en || it.name, sub: code };
+    if (Lang.mode === 'ko' || !it.en) return { name: it.name, sub: code };
+    return { name: it.name, sub: `${it.en}, ${code}` };
+  }
+
+  // Codes are read from the laser marking on each instrument; guess: true means no marking was legible.
+  const STEPS = ['종판 처리', '트라이얼', '케이지 삽입', '골이식', '보조 기구'];
+  const STEP_EN = { '전체': 'All', '종판 처리': 'Endplate prep', '트라이얼': 'Trialing', '케이지 삽입': 'Cage insertion', '골이식': 'Bone grafting', '보조 기구': 'Accessories' };
+  const ITEMS = [
+    { step: '종판 처리', name: 'LT Shaver 9×11', code: 'Depth marks 20, 25, 30, 35', img: 'lt-shaver', zoom: 1.12 },
+    { step: '종판 처리', name: 'LT Shaver (각도형)', en: 'LT Shaver, angled', code: 'Gold tip, angled', img: 'shaver-angled', zoom: 1.12, guess: true },
+    { step: '종판 처리', name: 'T-핸들 쉐이버 (직선형)', en: 'T-handle Shaver, straight', code: '각인 확인 필요', codeEn: 'Marking not visible', img: 't-handle-straight', zoom: 1.12, guess: true },
+    { step: '종판 처리', name: 'T-핸들 쉐이버 (각도형)', en: 'T-handle Shaver, angled', code: '각인 확인 필요', codeEn: 'Marking not visible', img: 't-handle-angled', zoom: 1.12, guess: true },
+    { step: '트라이얼', name: 'eX Trial', code: 'Trial 45-09, eX 200818', img: 'trial', zoom: 1.5 },
+    { step: '트라이얼', name: 'eX Trial Holder', code: '2070-2010', img: 'trial-holder', zoom: 1.1 },
+    { step: '트라이얼', name: 'eX Trial Remover', code: '2070-2011', img: 'trial-remover', zoom: 1.1 },
+    { step: '케이지 삽입', name: 'eX Cage Guide & Cage Dilator', code: 'eX Ca 20-01, eX Di 20-02', img: 'cage-guide-dilator', zoom: 1.25 },
+    { step: '케이지 삽입', name: 'Cage Wing Guard', code: 'CWG 20-01', img: 'cage-wing-guard', zoom: 1.12 },
+    { step: '케이지 삽입', name: 'Cage Impactor #11', code: 'Caim 20-11', img: 'cage-impactor', zoom: 1.15 },
+    { step: '케이지 삽입', name: 'Interbody Cage', code: '6D 45×17×11, 6D 45×17×13, LT45 19×9×8D', img: 'cages', zoom: 1.3 },
+    { step: '골이식', name: 'Bone Packing Block', code: 'eXB2008', img: 'bone-packing-block', zoom: 1.45 },
+    { step: '골이식', name: 'Bone Impactor', code: '0901-3004', img: 'bone-impactor', zoom: 1.25 },
+    { step: '보조 기구', name: 'Hammer', code: '2001-2006', img: 'hammer', zoom: 1.3 },
+    { step: '보조 기구', name: 'Slap Hammer', code: '2001-7001', img: 'slap-hammer', zoom: 1.2 },
+    { step: '보조 기구', name: '훅 프로브', en: 'Hook probe', code: '각인 확인 필요', codeEn: 'Marking not visible', img: 'hook', zoom: 1.1, guess: true },
+  ].filter(i => !i.guess);   // 이름을 추정한 기구는 공개하지 않습니다
+  // How each instrument lies in the hero: tilt (deg) and scale, tuned so long and small pieces read at a similar size
+  const POSE = {
+    'lt-shaver': [-12, 1.3], 'shaver-angled': [-12, 1.3], 't-handle-straight': [-8, 1.2], 't-handle-angled': [-8, 1.2],
+    'trial': [0, 1.75], 'trial-holder': [-9, 1.22], 'trial-remover': [-10, 1.2],
+    'cage-guide-assembled': [-6, 1.18], 'cage-wing-guard': [-10, 1.25], 'cage-impactor': [-12, 1.25], 'cages': [0, 1.45],
+    'bone-packing-block': [0, 1.6], 'bone-impactor': [-10, 1.4], 'hammer': [-8, 1.35], 'slap-hammer': [-10, 1.15], 'hook': [-12, 1.2],
+  };
+  // Hero runs through the whole set, starting from the eX Cage Guide (shown with its dilator fitted)
+  const start = ITEMS.findIndex(it => it.img === 'cage-guide-dilator');
+  const HERO = [...ITEMS.slice(start), ...ITEMS.slice(0, start)]
+    .map(it => it.img === 'cage-guide-dilator' ? { ...it, name: 'eX Cage Guide', img: 'cage-guide-assembled' } : it);
+
+  /* ---------- Liquid silver: a slow, brushed metal surface drawn in one fragment shader ---------- */
+  (function silver() {
+    const canvas = document.getElementById('silver');
+    const gl = canvas.getContext('webgl', { antialias: false, premultipliedAlpha: false });
+    if (!gl) return;
+
+    const vs = `attribute vec2 p; void main(){ gl_Position = vec4(p, 0., 1.); }`;
+    const fs = `
+      precision highp float;
+      uniform vec2 res; uniform float t; uniform vec2 mouse; uniform float intro;
+      uniform vec3 c0; uniform vec3 c1; uniform vec3 c2; uniform vec3 c3;
+      float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float n(vec2 p){ vec2 i = floor(p), f = fract(p); vec2 u = f*f*(3.-2.*f);
+        return mix(mix(h(i), h(i+vec2(1,0)), u.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), u.x), u.y); }
+      float fbm(vec2 p){ float v = 0., a = .5; for (int i = 0; i < 5; i++){ v += a*n(p); p = p*2.02 + 3.1; a *= .5; } return v; }
+      void main(){
+        vec2 uv = gl_FragCoord.xy / res;
+        vec2 p = (gl_FragCoord.xy - .5*res) / res.y;
+        p.x *= .55;                                   /* stretch: reads as brushed, poured metal */
+        float s = t * .035;
+        vec2 q = vec2(fbm(p*1.6 + s), fbm(p*1.6 - s + 4.2));
+        float f = fbm(p*1.3 + 1.8*q + vec2(s*1.6, -s));
+        /* folds of the surface catch light in bands */
+        float band = .5 + .5*sin(f*9. + p.y*2.4 - t*.12);
+        vec2 m = (mouse - .5*res) / res.y; m.x *= .55;
+        float glow = .55 * exp(-3.2 * length(p - m));  /* light follows the pointer */
+        float v = clamp(band*.82 + f*.25 + glow*.6, 0., 1.);
+        vec3 col = v < .4 ? mix(c0, c1, v/.4) : v < .78 ? mix(c1, c2, (v-.4)/.38) : mix(c2, c3, (v-.78)/.22);
+        col += (h(gl_FragCoord.xy + t) - .5) * .012;  /* fine grain so gradients don't band */
+        col = mix(c1, col, intro);
+        gl_FragColor = vec4(col, 1.);
+      }`;
+    function sh(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, vs));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+    gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'p');
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const U = name => gl.getUniformLocation(prog, name);
+    const uRes = U('res'), uT = U('t'), uMouse = U('mouse'), uIntro = U('intro');
+
+    const hex = h => { h = h.trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255); };
+    function readPalette() {
+      const cs = getComputedStyle(document.documentElement);
+      ['c0', 'c1', 'c2', 'c3'].forEach((u, i) => gl.uniform3fv(U(u), hex(cs.getPropertyValue('--sh-' + i))));
+    }
+    readPalette();
+
+    // Rendered below CSS resolution: the surface is soft, and this keeps the GPU cost low
+    const SCALE = 0.5;
+    let w = 0, h = 0;
+    function resize() {
+      const r = canvas.getBoundingClientRect();
+      w = Math.max(1, Math.round(r.width * SCALE)); h = Math.max(1, Math.round(r.height * SCALE));
+      canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h); gl.uniform2f(uRes, w, h);
+    }
+    resize();
+
+    const mouse = { x: w * .72, y: h * .62, tx: w * .72, ty: h * .62 };
+    canvas.parentElement.addEventListener('pointermove', e => {
+      const r = canvas.getBoundingClientRect();
+      mouse.tx = (e.clientX - r.left) * SCALE; mouse.ty = (r.bottom - e.clientY) * SCALE;
+    });
+
+    const state = { intro: stillSilver ? 1 : 0 };
+    let running = false, last = performance.now(), time = 8;
+    function frame(now) {
+      if (!running) return;
+      const dt = Math.min((now - last) / 1000, .1); last = now;
+      time += dt;
+      mouse.x += (mouse.tx - mouse.x) * .05; mouse.y += (mouse.ty - mouse.y) * .05;
+      gl.uniform1f(uT, time); gl.uniform2f(uMouse, mouse.x, mouse.y); gl.uniform1f(uIntro, state.intro);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      requestAnimationFrame(frame);
+    }
+    function drawOnce() { gl.uniform1f(uT, time); gl.uniform2f(uMouse, mouse.x, mouse.y); gl.uniform1f(uIntro, 1); gl.drawArrays(gl.TRIANGLES, 0, 3); }
+
+    // Run only while the hero is on screen and the tab is in front
+    let onScreen = true;
+    function update() {
+      const should = onScreen && document.visibilityState === 'visible' && !stillSilver;
+      if (should && !running) { running = true; last = performance.now(); requestAnimationFrame(frame); }
+      if (!should) running = false;
+    }
+    new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; update(); }).observe(canvas);
+    document.addEventListener('visibilitychange', update);
+    window.addEventListener('resize', () => { resize(); if (!running) drawOnce(); });
+
+    if (stillSilver) drawOnce(); else update();
+    window.__silver = state;
+  })();
+
+  /* ---------- Hero carousel: the whole set, one every few seconds ----------
+     The progress bar is the timer: when it fills, the next instrument slides in. Hover, focus, the pause button,
+     scrolling away or switching tabs all stop it. With reduced motion the instruments cross-fade in place instead. */
+  (function carousel() {
+    const host = document.getElementById('slides');
+    const label = document.getElementById('slide-label');
+    const count = document.getElementById('slide-count');
+    const bar = document.getElementById('slide-bar');
+    const pauseBtn = document.getElementById('slide-pause');
+    const fig = document.getElementById('hero-object');
+    const DELAY = 4.2;
+    HERO.slice(1).forEach(it => {
+      const im = new Image(2000, 1333);
+      im.className = 'slide'; im.alt = it.name; im.decoding = 'async';
+      im.src = `img/products/${it.img}.jpg`;
+      host.appendChild(im);
+    });
+    const slides = [...host.children];
+    const shine = document.createElement('div');
+    shine.className = 'shine'; shine.setAttribute('aria-hidden', 'true');
+    host.appendChild(shine);
+    const pad = n => String(n).padStart(2, '0');
+    let i = 0, busy = false, userPaused = false, holding = false, onScreen = true;
+
+    function setLabel(k) {
+      const c = caption(HERO[k]);
+      label.innerHTML = `<b>${c.name}</b><span>${c.sub}</span>`;
+      count.textContent = `${pad(k + 1)} / ${pad(HERO.length)}`;
+    }
+    setLabel(0);
+    Lang.on(() => setLabel(i));
+    if (!window.gsap) return;
+
+    // GSAP owns each slide's transform so the slide (x) and the scroll drift (y) can share it
+    slides.forEach((s, k) => {
+      const [r, sc] = POSE[HERO[k].img] || [-8, 1.2];
+      gsap.set(s, { rotation: r, scale: sc, transformOrigin: '55% 50%', opacity: k === 0 ? 1 : 0 });
+    });
+
+    // Mask for the light: the instrument's silhouette, read from the photo's own pixels (its ground is white)
+    const masks = new Map();
+    function maskFor(img) {
+      if (masks.has(img)) return masks.get(img);
+      let url = null;
+      try {
+        const c = document.createElement('canvas'); c.width = 750; c.height = 500;
+        const g = c.getContext('2d', { willReadFrequently: true });
+        g.drawImage(img, 0, 0, 750, 500);
+        const d = g.getImageData(0, 0, 750, 500), p = d.data;
+        for (let k = 0; k < p.length; k += 4) {
+          const low = Math.min(p[k], p[k + 1], p[k + 2]);
+          p[k] = p[k + 1] = p[k + 2] = 255;
+          p[k + 3] = Math.max(0, Math.min(255, (232 - low) * 5));
+        }
+        g.putImageData(d, 0, 0);
+        url = c.toDataURL('image/png');
+      } catch (e) { /* no mask, no light; the slide still shows */ }
+      masks.set(img, url);
+      return url;
+    }
+    let sweep = null;
+    function passLight(img) {
+      if (sweep) sweep.kill();
+      gsap.set(shine, { opacity: 0 });
+      const run = () => {
+        const url = maskFor(img);
+        if (!url || img !== slides[i]) return;
+        shine.style.webkitMaskImage = shine.style.maskImage = `url(${url})`;
+        // Follows the slide's own tilt, scale and scroll drift
+        const follow = () => gsap.set(shine, { rotation: gsap.getProperty(img, 'rotation'), scale: gsap.getProperty(img, 'scale'), y: gsap.getProperty(img, 'y'), transformOrigin: '55% 50%' });
+        follow();
+        // The light changes, nothing moves, so this runs with reduced motion too
+        sweep = gsap.timeline({ onUpdate: follow })
+          .set(shine, { opacity: 1, backgroundPosition: '120% 0%' })
+          .to(shine, { backgroundPosition: '-20% 0%', duration: 1.9, ease: 'power1.inOut' })
+          .set(shine, { opacity: 0 });
+      };
+      img.complete && img.naturalWidth ? run() : img.addEventListener('load', run, { once: true });
+    }
+
+    const timer = gsap.fromTo(bar, { scaleX: 0 }, { scaleX: 1, duration: DELAY, ease: 'none', paused: true, onComplete: () => step(1) });
+    function sync() {
+      const stop = userPaused || holding || !onScreen;
+      stop ? timer.pause() : timer.resume();
+      pauseBtn.setAttribute('aria-pressed', String(userPaused));
+      pauseBtn.setAttribute('aria-label', userPaused ? '자동 넘김 재생' : '자동 넘김 일시정지');
+    }
+    function show(next, dir) {
+      if (next === i || busy) return;
+      const from = slides[i], to = slides[next];
+      from.classList.remove('is-current'); to.classList.add('is-current');
+      i = next; setLabel(i); host.dataset.index = i;
+      busy = true;
+      const done = () => { busy = false; passLight(to); };
+      if (reduceMotion) {
+        gsap.timeline({ onComplete: done }).to(from, { opacity: 0, duration: .6 }, 0).to(to, { opacity: 1, duration: .6 }, 0);
+      } else {
+        gsap.timeline({ onComplete: done })
+          .to(from, { x: -160 * dir, opacity: 0, duration: .7, ease: 'power2.in' }, 0)
+          .fromTo(to, { x: 200 * dir, opacity: 0 }, { x: 0, opacity: 1, duration: 1.1, ease: 'expo.out' }, .4)
+          .fromTo(label, { opacity: 0, x: 10 * dir }, { opacity: 1, x: 0, duration: .5, ease: 'power2.out' }, .5);
+      }
+      timer.restart(); sync();
+    }
+    const step = d => show((i + d + slides.length) % slides.length, d);
+
+    document.getElementById('slide-next').addEventListener('click', () => step(1));
+    document.getElementById('slide-prev').addEventListener('click', () => step(-1));
+    pauseBtn.addEventListener('click', () => { userPaused = !userPaused; sync(); });
+    fig.addEventListener('pointerenter', () => { holding = true; sync(); });
+    fig.addEventListener('pointerleave', () => { holding = false; sync(); });
+    fig.addEventListener('focusin', () => { holding = true; sync(); });
+    fig.addEventListener('focusout', () => { holding = false; sync(); });
+    new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; sync(); }).observe(fig);
+    // Let the opening moment finish before the first change
+    gsap.delayedCall(reduceMotion ? 0 : 1.6, () => { timer.restart(); sync(); passLight(slides[0]); });
+  })();
+
+  /* ---------- One opening moment: the surface polishes in, the headline and instrument settle ---------- */
+  if (window.gsap && !reduceMotion) {
+    gsap.registerPlugin(ScrollTrigger);
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    if (window.__silver) tl.to(window.__silver, { intro: 1, duration: 1.8, ease: 'power2.inOut' }, 0);
+    tl.from('.hero h1 .line', { yPercent: 40, opacity: 0, duration: 1.1, stagger: .12 }, .15)
+      .from('.hero-en, .hero-lead, .hero-actions, .hero-meta', { y: 16, opacity: 0, duration: .8, stagger: .08 }, .45)
+      // Fade the slide itself: opacity on a wrapper would isolate the multiply blend
+      .from('#slides .slide.is-current', { x: 80, opacity: 0, duration: 1.6 }, .2)
+      .from('#hero-object figcaption', { opacity: 0, duration: .6 }, 1.2);
+    // The instruments drift a little as the hero scrolls away. Moved on each img:
+    // a transform on any wrapper would isolate the multiply blend from the silver surface.
+    gsap.to('#slides .slide', { y: -70, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  } else if (window.__silver) {
+    window.__silver.intro = 1;
+  }
+
+  /* ---------- Procedure: on wide screens, the image stage sticks and follows the step in view ---------- */
+  (function procedure() {
+    const section = document.getElementById('procedure');
+    const steps = [...section.querySelectorAll('.proc-step')];
+    const frame = document.getElementById('proc-frame');
+    const bars = [...document.querySelectorAll('#proc-rail i')];
+    // Build the stage from the step images so the content lives in one place
+    const imgs = steps.map(s => {
+      const src = s.querySelector('.proc-img img');
+      const img = src.cloneNode();
+      img.alt = '';
+      frame.appendChild(img);
+      return img;
+    });
+    function activate(i) {
+      steps.forEach((s, k) => s.classList.toggle('is-active', k === i));
+      imgs.forEach((im, k) => im.classList.toggle('is-active', k === i));
+    }
+    // The sticky stage is layout, not motion, so it stays on with reduced motion; only its fades are dropped
+    if (!window.gsap) return;
+    const mm = gsap.matchMedia();
+    mm.add('(min-width: 1024px)', () => {
+      section.classList.add('staged');
+      activate(0);
+      const triggers = steps.map((s, i) => ScrollTrigger.create({
+        trigger: s, start: 'top 55%', end: 'bottom 55%',
+        onToggle: self => { if (self.isActive) activate(i); },
+        onUpdate: self => gsap.set(bars[i], { scaleX: self.progress })
+      }));
+      ScrollTrigger.refresh();
+      return () => { section.classList.remove('staged'); triggers.forEach(t => t.kill()); };
+    });
+  })();
+
+  /* ---------- Photo viewer ---------- */
+  const Viewer = (() => {
+    const dlg = document.getElementById('viewer');
+    const stage = document.getElementById('viewer-stage'), img = document.getElementById('viewer-img');
+    const nameEl = document.getElementById('viewer-name'), codeEl = document.getElementById('viewer-code');
+    const countEl = document.getElementById('viewer-count');
+    const prev = document.getElementById('viewer-prev'), next = document.getElementById('viewer-next');
+    let list = [], k = 0, opener = null;
+    const pad = n => String(n).padStart(2, '0');
+
+    function render() {
+      const it = list[k];
+      stage.classList.remove('zoomed');
+      stage.classList.toggle('blend', !!it.white);   // white-ground product shots blend into the steel plate
+      img.src = it.src; img.alt = it.name;
+      nameEl.textContent = it.name; codeEl.textContent = it.code || '';
+      const many = list.length > 1;
+      countEl.textContent = many ? `${pad(k + 1)} / ${pad(list.length)}` : '';
+      prev.hidden = next.hidden = !many;
+    }
+    function open(items, index, from) {
+      list = items; k = index; opener = from || document.activeElement;
+      render();
+      dlg.showModal();
+      if (window.gsap && !reduceMotion) gsap.fromTo('.viewer-panel', { scale: .94, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: 'expo.out' });
+    }
+    function go(d) {
+      if (list.length < 2) return;
+      k = (k + d + list.length) % list.length;
+      render();
+      if (window.gsap && !reduceMotion) gsap.fromTo(img, { opacity: 0, x: 30 * d }, { opacity: 1, x: 0, duration: .45, ease: 'power3.out' });
+    }
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+    document.getElementById('viewer-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });   // click outside the panel
+    dlg.addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
+    dlg.addEventListener('close', () => { if (opener && opener.focus) opener.focus(); });
+
+    // Click the photo to look closer; the zoom follows the pointer so the engraving can be read
+    function aim(e) {
+      const r = stage.getBoundingClientRect();
+      img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+    }
+    stage.addEventListener('click', e => {
+      const zoom = !stage.classList.contains('zoomed');
+      if (zoom) aim(e);
+      stage.classList.toggle('zoomed', zoom);
+    });
+    stage.addEventListener('pointermove', e => { if (stage.classList.contains('zoomed')) aim(e); });
+
+    return { open };
+  })();
+  const srcOf = it => it.dir === 'catalog' ? `img/catalog/${it.img}.jpg` : it.dir === '' ? `img/${it.img}.jpg` : `img/products/${it.img}.jpg`;
+  const entry = it => { const c = caption(it); return { src: srcOf(it), name: c.name, code: c.sub, white: !it.photo }; };
+
+  // Hero: the instrument showing now, inside the whole set
+  document.getElementById('slides-zoom').addEventListener('click', e => {
+    Viewer.open(HERO.map(entry), +document.getElementById('slides').dataset.index || 0, e.currentTarget);
+  });
+  // Single photos, and the procedure photos as one group
+  document.querySelectorAll('img[data-zoom]').forEach(el => {
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    const item = im => ({ src: im.currentSrc || im.src, name: im.dataset.name || im.alt, code: im.dataset.code, white: im.dataset.zoom === 'white' });
+    const openIt = () => {
+      const group = el.dataset.group ? [...document.querySelectorAll(`.proc-step img[data-group="${el.dataset.group}"]`)] : [el];
+      // The sticky stage holds copies of the step photos, so match by source rather than by element
+      Viewer.open(group.map(item), Math.max(0, group.findIndex(g => g.src === el.src)), el);
+    };
+    el.addEventListener('click', openIt);
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openIt(); } });
+  });
+
+  /* ---------- Catalog: four tabs, one per instrument set ----------
+     Names and page numbers follow the company's PDF catalogs. Photos are the catalog originals with the blue drape
+     regraded to a dark steel surface (photo: true), so instruments keep their real shadows and reflections. */
+  const C = (name, img, page, extra = {}) => ({ name, img, dir: 'catalog', code: `Catalog p.${page}`, codeKo: `카탈로그 ${page}쪽`, zoom: 1, photo: true, ...extra });
+  const LINES = {
+    dd: { ko: 'Dual Portal 감압술', en: 'Dual Portal decompression', items: [
+      C('Dual Portal Scope / Sheath', 'dd-scope-sheath', 2), C('Rotatory Kerrison Punch', 'dd-rotatory-kerrison', 3),
+      C('Kerrison Punch / Foraminal K-Punch', 'dd-kerrison-foraminal', 4), C('Pituitary / Micro Pituitary', 'dd-pituitary-micro', 5),
+      C('Pituitary Forceps / Box Cutter', 'dd-pituitary-box', 6), C('Curette / Spade Knife', 'dd-curette-spade', 7),
+      C('Muscle Detacher / Hook', 'dd-muscle-detacher', 8), C('Root Retractor / Hemostatic Agent Delivery Tube', 'dd-root-retractor', 9),
+      C('Serial Dilator', 'dd-serial-dilator', 10), C('Double Ended Dissectors / Fan Dissector', 'dd-dissectors', 11),
+      C('Working Cannula', 'dd-working-cannula', 12), C('Scope & Working Cannula', 'dd-scope-cannula', 14),
+      C('Scope Cannula Self-retractor', 'dd-self-retractor', 15), C('Osteotome (Chisel I)', 'dd-osteotome-chisel', 16),
+      C('Osteotome (P-Chisel)', 'dd-osteotome-pchisel', 17), C('C-chisel', 'dd-c-chisel', 18),
+      C('Bone Chip Cannula and Mallet', 'dd-mallet', 19), C('Bone Wax', 'dd-bone-wax', 20),
+      C('Blade Holder', 'dd-blade-holder', 21), C('Dura Suture Pusher', 'dd-dura-suture', 22),
+      C('Endo Arm', 'dd-endo-arm', 23), C('Drape', 'dd-drape', 24), C('Dual Portal Tray', 'dd-tray', 25),
+    ] },
+    uf: { ko: 'Dual Portal 유합술 (UBE)', en: 'Dual Portal fusion (UBE)', items: [
+      C('eX TLIF Cage Guide', 'uf-ex-tlif-cage-guide', 2), C('Cage Guide', 'uf-cage-guide', 3),
+      C('Harrison Glider & Dilator', 'uf-harrison', 4), C('Curette (Square)', 'uf-curette-square', 6),
+      C('Curette (Ring)', 'uf-curette-ring', 7), C('Osteotome (Chisel I)', 'uf-osteotome-chisel', 8),
+      C('Osteotome (P-Chisel II)', 'uf-osteotome-pchisel', 9), C('Bone Chip Cannula and Mallet', 'uf-mallet', 10),
+      C('Cage Impactor', 'uf-cage-impactor', 11), C('Dura Suture Pusher', 'uf-dura-suture', 12),
+      C('Prep Elevator', 'uf-prep-elevator', 13), C('Prep Dissector', 'uf-prep-dissector', 14),
+      C('Prep Reamer', 'uf-prep-reamer', 15), C('Bone Cutter / Disc Remover', 'uf-bone-cutter', 16),
+    ] },
+    ex: { ko: 'eX TLIF 세트', en: 'eX TLIF set', items: ITEMS },
+    of: { ko: 'One Portal 유합술', en: 'One Portal fusion', items: [
+      C('Uniportal Fusion Set', 'of-set', 2),
+      C('Harrison Glider & Dilator Double', 'of-harrison-double', 3), C('Harrison Glider & Dilator', 'of-harrison-set', 4),
+      C('Harrison Glider & Dilator', 'of-harrison-cages', 5), C('Harrison Glider & Dilator Single', 'of-harrison-single', 7),
+      C('Endo Curette and Cob', 'of-curette-cob', 9), C('Endo Dissector and Hook', 'of-dissector-hook', 10),
+      C('Endo Prep. Dissector', 'of-prep-dissector', 11), C('Bone Wax and Hemostatic Agent Delivery Tube', 'of-bone-wax-tube', 12),
+      C('Endo Cutting Forcep', 'of-cutting-forcep', 13), C('Prep Reamer', 'of-prep-reamer', 14),
+      C('Endo Chisel and Inner Sleeve', 'of-chisel-sleeve', 15), C('Endo Rotatory K-Punch', 'of-rotatory-kpunch', 16),
+      C('Hemostat Agent Dispenser and Dura Suture Pusher', 'of-dispenser-pusher', 17),
+    ] },
+  };
+
+  const tabsEl = document.getElementById('line-tabs');
+  const stepsEl = document.getElementById('steps'), gridEl = document.getElementById('grid');
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  let line = 'dd', current = '전체';
+  let q = '', all = false;
+  const finder = document.getElementById('find'), moreBtn = document.getElementById('more'), noneEl = document.getElementById('none');
+  const visible = () => q ? Object.values(LINES).flatMap(l => l.items).filter(i => `${i.name} ${i.en || ''} ${i.code}`.toLowerCase().includes(q)) : line !== 'ex' ? LINES[line].items : current === '전체' ? ITEMS : ITEMS.filter(i => i.step === current);
+
+  function renderTabs() {
+    tabsEl.innerHTML = Object.entries(LINES).map(([k, l]) =>
+      `<button type="button" class="line-tab" role="tab" aria-selected="${!q && k === line}" data-line="${k}"><span lang="ko">${l.ko}</span><em lang="en">${l.en}</em><span class="count">${l.items.length}</span></button>`).join('');
+  }
+  function renderSteps() {
+    stepsEl.hidden = !!q || line !== 'ex';
+    stepsEl.innerHTML = ['전체', ...STEPS].map(s => {
+      const n = s === '전체' ? ITEMS.length : ITEMS.filter(i => i.step === s).length;
+      return `<button type="button" class="step" aria-pressed="${s === current}" data-step="${s}"><span lang="ko">${s}</span> <em lang="en">${STEP_EN[s]}</em><span class="count">${n}</span></button>`;
+    }).join('');
+  }
+  function renderGrid() {
+    const items = visible(), shown = q || all ? items : items.slice(0, 8);
+    noneEl.hidden = !!items.length; noneEl.textContent = Lang.pick('찾는 기구가 없습니다. 문의 양식으로 알려 주세요.', 'No match. Tell us what you need in the form.');
+    moreBtn.hidden = shown.length === items.length; moreBtn.textContent = Lang.pick(`나머지 ${items.length - shown.length}종 더 보기`, `Show ${items.length - shown.length} more`, ' / ');
+    gridEl.innerHTML = shown.map((i, k) => `
+      <article class="item">
+        <button type="button" class="item-photo plate${i.photo ? ' photo' : ''}" data-index="${k}" aria-label="${esc(i.en || i.name)}, ${Lang.pick('크게 보기', 'enlarge')}"><img src="${srcOf(i)}" alt="" width="1600" height="1067" loading="lazy" style="--zoom:${i.zoom}"></button>
+        <div class="item-body">
+          <span class="item-name"${i.en ? ' lang="ko"' : ''}>${esc(i.name)}</span>
+          ${i.en ? `<span class="item-en" lang="en">${esc(i.en)}</span>` : ''}
+          <span class="item-code">${i.codeKo ? esc(Lang.mode === 'ko' ? i.codeKo : i.code)
+            : i.codeEn ? `<span lang="ko">${esc(i.code)}</span><span lang="en">${esc(i.codeEn)}</span>` : esc(i.code)}</span>
+          ${line === 'ex' && current === '전체' ? `<span class="item-group"><span lang="ko">${i.step}</span> <span lang="en">${STEP_EN[i.step]}</span></span>` : ''}
+        </div>
+      </article>`).join('');
+  }
+  function settle() {
+    // Cards answer the click: a short settle, then layout below has moved, so re-measure scroll triggers
+    if (window.gsap && !reduceMotion) gsap.from('#grid .item', { y: 12, opacity: 0, duration: .45, stagger: .02, ease: 'power2.out' });
+    if (window.ScrollTrigger) requestAnimationFrame(() => ScrollTrigger.refresh());
+  }
+  tabsEl.addEventListener('click', e => {
+    const b = e.target.closest('.line-tab');
+    if (!b || (!q && b.dataset.line === line)) return;
+    q = finder.value = ''; all = false; line = b.dataset.line; current = '전체';
+    renderTabs(); renderSteps(); renderGrid();
+    tabsEl.querySelector(`[data-line="${line}"]`).focus();
+    settle();
+  });
+  stepsEl.addEventListener('click', e => {
+    const b = e.target.closest('.step');
+    if (!b) return;
+    current = b.dataset.step; all = false;
+    renderSteps(); renderGrid();
+    stepsEl.querySelector(`[data-step="${current}"]`).focus();
+    settle();
+  });
+  // Links like the product-line rows open the matching tab
+  document.querySelectorAll('[data-open-line]').forEach(a => a.addEventListener('click', () => {
+    q = finder.value = ''; all = false; line = a.dataset.openLine; current = '전체'; renderTabs(); renderSteps(); renderGrid();
+  }));
+  renderTabs(); renderSteps(); renderGrid();
+  Lang.on(renderGrid);
+  finder.addEventListener('input', () => { q = finder.value.trim().toLowerCase(); renderTabs(); renderSteps(); renderGrid(); if (window.ScrollTrigger) ScrollTrigger.refresh(); });
+  moreBtn.addEventListener('click', () => { all = true; renderGrid(); gridEl.children[8]?.querySelector('button').focus(); if (window.ScrollTrigger) ScrollTrigger.refresh(); });
+  gridEl.addEventListener('click', e => {
+    const b = e.target.closest('button.item-photo');
+    if (!b) return;
+    Viewer.open(visible().map(entry), +b.dataset.index, b);
+  });
+
+  // "Request catalog" links preselect the product line in the form
+  document.querySelectorAll('[data-product]').forEach(a => {
+    a.addEventListener('click', () => { document.getElementById('f-product').value = a.dataset.product; });
+  });
+
+</script>
+<script src="js/store.js"></script>
+<script src="js/live.js"></script>
+
+</body>
+</html>
