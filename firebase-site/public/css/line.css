@@ -2,8 +2,7 @@
 .logo-line{position:absolute;inset:0;width:100%;height:100%;color:#F07A00;pointer-events:none;overflow:visible}
 .logo-line path{stroke-dasharray:1;stroke-dashoffset:0}
 .logo-line circle{transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.2,1.5,.4,1)}
-.line-hero,.line-patents{z-index:-1}
-@media (min-width:901px){.line-hero{-webkit-mask-image:linear-gradient(90deg,transparent var(--x0),#000 calc(var(--x0) + 70px));mask-image:linear-gradient(90deg,transparent var(--x0),#000 calc(var(--x0) + 70px))}}
+.line-patents{z-index:-1}
 .line-featured{z-index:0}.line-on .featured .wrap{position:relative;z-index:1}
 .read-line{position:absolute;left:0;bottom:-2px;width:100%;height:3px;pointer-events:none;overflow:visible}
 .read-line::before{content:"";position:absolute;inset:0;background:#F07A00;transform-origin:left;transform:scaleX(var(--p,0))}

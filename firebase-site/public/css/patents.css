@@ -5,14 +5,14 @@
 .patents .section-head p{color:#2C333C}.patents .kicker{color:#3A424D}
 .glass-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .glass{position:relative;display:flex;flex-direction:column;gap:10px;min-height:264px;padding:22px 22px 20px;border-radius:22px;overflow:hidden;
-  background:linear-gradient(155deg,rgba(255,255,255,.66),rgba(255,255,255,.34) 55%,rgba(255,255,255,.5));
-  -webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);
+  background:linear-gradient(155deg,rgba(255,255,255,.46),rgba(255,255,255,.17) 55%,rgba(255,255,255,.32));
+  -webkit-backdrop-filter:blur(8px) saturate(1.5);backdrop-filter:blur(8px) saturate(1.5);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 1px 0 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.35),0 0 0 1px rgba(255,255,255,.28),0 24px 44px -26px rgba(20,26,34,.55)}
-.glass::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--x,20%) var(--y,-10%),rgba(255,255,255,.6),transparent 70%)}
+.glass::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--x,20%) var(--y,-10%),rgba(255,255,255,.42),transparent 70%)}
 .glass>*{position:relative}
-.glass-year{font-size:.875rem;font-weight:600;color:#3A424D;font-variant-numeric:tabular-nums}
+.glass-year{font-size:.875rem;font-weight:600;color:#262D36;font-variant-numeric:tabular-nums}
 .glass h3{font-size:1.2rem;line-height:1.35;letter-spacing:-.02em;color:#101318}
-.glass p{font-size:.95rem;line-height:1.6;color:#2C333C}
+.glass p{font-size:.95rem;line-height:1.6;color:#1E242C}
 .glass-no{white-space:pre-line;margin-top:auto;padding-top:14px;border-top:1px solid rgba(20,26,34,.16);font-size:.85rem;line-height:1.5;font-weight:600;color:#1B2027;font-variant-numeric:tabular-nums}
 :root[data-lang=both] .glass [lang=en]{display:block;font-size:.84em;font-weight:400}
 .patent-chip{justify-self:start;margin-top:6px;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:600;color:#1B2027;background:linear-gradient(180deg,#fff,#E3E7EC);box-shadow:0 0 0 1px rgba(20,26,34,.14),inset 0 1px 0 #fff}
