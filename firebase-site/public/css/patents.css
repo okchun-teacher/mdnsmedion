@@ -1,0 +1,23 @@
+/* 특허: 은빛 금속과 주황색 선 위에 놓인 유리 카드 */
+.patents{--sh-0:#77828F;--sh-1:#AEB7C2;--sh-2:#DCE1E6;--sh-3:#FFFFFF;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(150deg,#C3CAD2,#EEF0F3 45%,#A9B2BD);padding-block:clamp(80px,9vw,136px)}
+.patents canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.patents .pulse{position:absolute;z-index:-1;left:0;top:50%;width:100%;height:min(560px,60%);transform:translateY(-42%);pointer-events:none}
+.patents .section-head p{color:#2C333C}.patents .kicker{color:#3A424D}
+.glass-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.glass{position:relative;display:flex;flex-direction:column;gap:10px;min-height:264px;padding:22px 22px 20px;border-radius:22px;overflow:hidden;
+  background:linear-gradient(155deg,rgba(255,255,255,.66),rgba(255,255,255,.34) 55%,rgba(255,255,255,.5));
+  -webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 1px 0 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.35),0 0 0 1px rgba(255,255,255,.28),0 24px 44px -26px rgba(20,26,34,.55)}
+.glass::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--x,20%) var(--y,-10%),rgba(255,255,255,.6),transparent 70%)}
+.glass>*{position:relative}
+.glass-year{font-size:.875rem;font-weight:600;color:#3A424D;font-variant-numeric:tabular-nums}
+.glass h3{font-size:1.2rem;line-height:1.35;letter-spacing:-.02em;color:#101318}
+.glass p{font-size:.95rem;line-height:1.6;color:#2C333C}
+.glass-no{white-space:pre;margin-top:auto;padding-top:14px;border-top:1px solid rgba(20,26,34,.16);font-size:.85rem;line-height:1.5;font-weight:600;color:#1B2027;font-variant-numeric:tabular-nums}
+:root[data-lang=both] .glass [lang=en]{display:block;font-size:.84em;font-weight:400}
+.patent-chip{justify-self:start;margin-top:6px;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:600;color:#1B2027;background:linear-gradient(180deg,#fff,#E3E7EC);box-shadow:0 0 0 1px rgba(20,26,34,.14),inset 0 1px 0 #fff}
+:root[data-lang=both] .patent-chip [lang=en]{display:none}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.86)}}
+@media (prefers-reduced-transparency:reduce){.glass{background:#F7F8FA;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (max-width:1080px){.glass-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.glass{min-height:216px}}
+@media (max-width:560px){.glass-grid{grid-template-columns:minmax(0,1fr);gap:12px}.glass{min-height:0;padding:20px}.glass-no{margin-top:6px}}
