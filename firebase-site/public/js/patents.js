@@ -16,7 +16,7 @@
       { ko: '수술용 물받이', en: 'Surgical water barrier', dKo: '수술 부위 둘레의 물을 모아 밖으로 빼는 물받이', dEn: 'Collects fluid around the surgical site and drains it away', reg: '', app: '10-2019-0094335', year: 2019, products: [] },
     ],
   };
-  const preview = new URLSearchParams(location.search).get('preview') === 'patents';
+  const preview = new URLSearchParams(location.search).get('preview')?.split(',').includes('patents');
   const on = PATENTS.show || preview;
   const el = (t, p = {}, ...k) => { const n = Object.assign(document.createElement(t), p); n.append(...k); return n; };
   const two = (ko, en) => [el('span', { lang: 'ko', textContent: ko }), ' ', el('span', { lang: 'en', textContent: en })];
