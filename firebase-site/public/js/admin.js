@@ -52,7 +52,7 @@
     f.append(
       el('section', { className: 'group' }, el('h2', { textContent: '연락처와 사업자 정보' }), el('div', { className: 'two' }, field('phone', '대표 전화', s.phone), field('email', '문의받을 이메일', s.email, { type: 'email' }), field('bizNo', '사업자등록번호', s.bizNo), field('deviceNo', '의료기기 허가·신고 번호', s.deviceNo)), pair('reply', '문의 회신 안내'), pair('transit', '대중교통 안내')),
       el('section', { className: 'group' }, el('h2', { textContent: '회사와 제품 소개' }), pair('about', '회사 소개'), pair('greeting', '대표 인사말'), pair('brand', 'S-MEDiOn 소개'), pair('harrison', 'Harrison Glider 소개')),
-      el('section', { className: 'group' }, el('h2', { textContent: '개인정보 보관 기간' }), el('div', { className: 'two' }, field('retentionKo', '보관 기간', s.retentionKo || '문의 처리 완료 후 1년', { req: 1 }), field('retentionEn', '보관 기간 (영어)', s.retentionEn || 'one year after your inquiry is closed', { req: 1 }))),
+      el('section', { className: 'group' }, el('h2', { textContent: '개인정보 처리방침' }), el('div', { className: 'two' }, field('officerKo', '개인정보 담당자 (이름 또는 부서)', s.officerKo), field('officerEn', '개인정보 담당자 (영어)', s.officerEn), field('retentionKo', '보관 기간', s.retentionKo || '문의 처리 완료 후 1년', { req: 1 }), field('retentionEn', '보관 기간 (영어)', s.retentionEn || 'one year after your inquiry is closed', { req: 1 }))),
       el('div', { className: 'save' }, el('button', { className: 'btn', textContent: '회사 정보 저장' })));
     f.onsubmit = async e => { e.preventDefault(); const v = Object.fromEntries([...new FormData(f)].map(([k, x]) => [k, x.trim()])); if (await attempt(() => Store.saveSite(v), '저장했습니다. 사이트를 새로고침하면 보입니다.')) dirty = false; };
     return [f];

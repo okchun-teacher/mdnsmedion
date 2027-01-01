@@ -1,0 +1,9 @@
+*{box-sizing:border-box}body{margin:0;background:#F2F3F5;color:#14171C;font:400 1.0625rem/1.75 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+[data-lang=ko] .en,[data-lang=en] .ko{display:none}.review{margin:0;background:#FFC000;text-align:center;font-weight:600;font-size:.9rem;padding:8px 16px}
+header,main{max-width:800px;margin:auto;padding:20px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px}header img{display:block;height:34px;width:auto}
+header button{font:600 .9rem/1 inherit;font-family:inherit;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:none;color:#4A515B;cursor:pointer}header button[aria-pressed=true]{background:#fff;color:#14171C;box-shadow:0 0 0 1px #D6DAE0}
+main{padding-bottom:96px}h1{font-size:clamp(1.9rem,1.4rem + 2vw,2.6rem);line-height:1.25;letter-spacing:-.025em;margin:28px 0 16px}h2{font-size:1.25rem;line-height:1.4;margin:0 0 10px}
+.lead,section p,dd,li{color:#3A414B}section{border-top:1px solid #D6DAE0;padding:28px 0 20px}section p{margin:0 0 12px}ul{margin:0;padding-left:1.2em}
+dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 16px;margin:0 0 14px}dt{font-weight:600}dd{margin:0}a{color:#9A4B00}.back{display:inline-block;padding:12px 0;font-weight:600}:focus-visible{outline:3px solid #F07A00;outline-offset:3px;border-radius:4px}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}}
+@media print{.review,header div,.back{display:none}body{background:#fff}}
