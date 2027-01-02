@@ -15,6 +15,14 @@ img { max-width: 100%; }
 <meta property="og:title" content="엠디앤컴퍼니 | 척추 내시경 수술 기구">
 <meta property="og:description" content="양방향·단방향 척추 내시경 감압술과 유합술 기구를 공급합니다.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mdncompany.web.app/">
+<meta property="og:image" content="https://mdncompany.web.app/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="엠디앤컴퍼니 척추 내시경 수술 기구 / MD&amp;Company endoscopic spine surgery instruments">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon-touch.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"엠디앤컴퍼니","alternateName":"MD&Company","description":"척추 내시경 수술 기구 공급","address":{"@type":"PostalAddress","addressCountry":"KR","addressLocality":"서울특별시 종로구","streetAddress":"삼봉로 81, 두산위브파빌리온 1103호"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,14 +39,14 @@ img { max-width: 100%; }
   --line: #D6DAE0;
   --ink: #14171C;
   --ink-2: #4A515B;
-  --ink-3: #7B838E;
+  --ink-3: #535B66;
   --graphite: #15181D;
   --graphite-hi: #343A43;
   --on-graphite: #F1F3F6;
   --on-graphite-2: #A5ADB8;
   --accent: #F07A00;
   --accent-ink: #FFFFFF;
-  --accent-text: #B35800;
+  --accent-text: #9E4C00;
   --yellow: #FFB400;
   --todo-bg: #FBF1DE;
   --todo-ink: #7A5200;
@@ -335,7 +343,7 @@ img { display: block; }
 .leader { border-radius: var(--radius); padding: 28px; display: grid; gap: 4px; align-content: end; min-height: 190px; color: #15181D; box-shadow: 0 0 0 1px var(--line); }
 .leader .role { font-size: var(--t-small); color: #4A515B; }
 .leader .name { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.02em; }
-.leader .en { font-size: var(--t-small); color: #6E7681; letter-spacing: .04em; }
+.leader .en { font-size: var(--t-small); color: #565E69; letter-spacing: .04em; text-transform: uppercase; }
 .greeting { margin: 0; padding: 28px; border-left: 2px solid var(--accent); display: grid; align-content: center; }
 .greeting p { font-size: 1.1rem; }
 @media (max-width: 860px) { .leaders { grid-template-columns: 1fr 1fr; } .greeting { grid-column: 1 / -1; } }
@@ -384,6 +392,7 @@ img { display: block; }
 form.inquiry { background: var(--raised); border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 3vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 18px; box-shadow: 0 30px 60px -40px rgba(20, 25, 32, .35); }
 .field { display: grid; gap: 6px; min-width: 0; }
 .field.full { grid-column: 1 / -1; }
+.req { color: #B3261E; font-weight: 700; } .req-note { margin: 0; font-size: var(--t-small); color: var(--ink-2); }
 .field label { font-size: var(--t-small); font-weight: 500; color: var(--ink-2); }
 .field input, .field select, .field textarea {
   font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg);
@@ -447,7 +456,7 @@ button.item-photo, .slides-zoom { display: block; width: 100%; padding: 0; borde
 .partners h3 small, .field label small, .facts dt small { font-weight: 400; color: var(--ink-3); margin-left: .35em; }
 .facts dt small { display: block; margin-left: 0; }
 .consent small { display: block; color: var(--ink-3); }
-.leader .role [lang="en"] { margin-left: .4em; color: #6E7681; }
+.leader .role [lang="en"] { margin-left: .4em; color: #565E69; }
 .step em { font-style: normal; font-size: .82em; opacity: .7; }
 .item-en { font-size: .82rem; color: var(--ink-3); }
 .contact-info .section-head { margin-bottom: 0; }
@@ -461,6 +470,9 @@ button.item-photo, .slides-zoom { display: block; width: 100%; padding: 0; borde
 .lang-switch button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(20, 25, 32, .16); }
 @media (max-width: 1120px) { .lang-switch { margin-left: auto; } .site-header .btn { margin-left: 0; } }
 :root[data-lang="ko"] [lang="en"]:not(.keep) { display: none !important; }
+/* In English the founders' English names lead */
+:root[data-lang="en"] .leader .en { order: 1; font-size: 1.55rem; font-weight: 600; letter-spacing: -0.02em; color: inherit; text-transform: none; }
+:root[data-lang="en"] .leader .name { order: 2; font-size: var(--t-small); font-weight: 400; letter-spacing: 0; color: #565E69; }
 :root[data-lang="en"] [lang="ko"]:not(.keep) { display: none !important; }
 :root[data-lang="en"] :is(.h-en, .h3-en, .en-p) { font-size: inherit; font-weight: inherit; color: inherit; letter-spacing: inherit; margin-top: 0; }
 :root[data-lang="en"] :is(small, em, i)[lang="en"] { font-size: inherit; font-weight: inherit; color: inherit; opacity: 1; margin-left: 0; }
@@ -491,8 +503,6 @@ button.item-photo, .slides-zoom { display: block; width: 100%; padding: 0; borde
 }
 .tome-cover:hover, .tome-cover:focus-visible { transform: rotateY(-14deg) translateY(-6px); box-shadow: inset 7px 0 10px -6px rgba(0, 0, 0, .75), 24px 40px 56px -28px rgba(0, 0, 0, .95); }
 .tome-cover:hover::after { transform: translateX(120%); }
-.tome-logo { position: absolute; z-index: 2; top: 20px; left: 26px; }
-.tome-logo img { height: 26px; width: auto; }
 .tome-title { position: absolute; z-index: 2; left: 26px; right: 20px; bottom: 22px; font-size: 1.35rem; line-height: 1.2; letter-spacing: -0.02em; }
 .tome-title b { display: block; font-weight: 600; }
 .tome-title b[lang="en"] { margin-top: 4px; font-size: .78rem; font-weight: 400; letter-spacing: .02em; color: #C7CDD6; }
@@ -773,8 +783,8 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
             <div><dt><span lang="ko">판매</span> <span lang="en">Sales</span></dt><dd><b><span lang="ko">엠디앤컴퍼니</span> <span lang="en">MD&amp;Company</span></b><span class="since"><span lang="ko">2012년 9월 창업</span> <span lang="en">Since September 2012</span></span></dd></div>
           </dl>
           <div class="leaders">
-        <div class="leader plate"><span class="role"><span lang="ko">공동 창업자, CEO</span> <span lang="en">Co-founder, CEO</span></span><span class="name">전지운</span><span class="en">WILLIAM CHUN JIWOON</span></div>
-        <div class="leader plate"><span class="role"><span lang="ko">공동 창업자, 대표이사</span> <span lang="en">Co-founder, Representative Director</span></span><span class="name">박진희</span><span class="en">JINHEE PARK</span></div>
+        <div class="leader plate"><span class="role"><span lang="ko">공동 창업자, CEO</span> <span lang="en">Co-founder, CEO</span></span><span class="name keep" lang="ko">전지운</span><span class="en">William Chun Jiwoon</span></div>
+        <div class="leader plate"><span class="role"><span lang="ko">공동 창업자, 대표이사</span> <span lang="en">Co-founder, Representative Director</span></span><span class="name keep" lang="ko">박진희</span><span class="en">Jinhee Park</span></div>
           </div>
         </div>
       </div>
@@ -814,7 +824,6 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
         <article class="tome">
           <a class="tome-cover" href="#contact" data-product="dual-decomp" aria-label="Dual Portal Decompression: request the catalog">
             <img src="img/catalog/dd-pituitary-micro.jpg" alt="" width="1500" height="1000" loading="lazy">
-            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
             <span class="tome-title"><b lang="ko">Dual Portal 감압술</b><b lang="en">Dual Portal Decompression</b></span>
           </a>
           <div class="tome-body">
@@ -826,7 +835,6 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
         <article class="tome">
           <a class="tome-cover" href="#contact" data-product="dual-fusion" aria-label="Dual Portal Fusion (UBE): request the catalog">
             <img src="img/catalog/uf-bone-cutter.jpg" alt="" width="1500" height="1000" loading="lazy">
-            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
             <span class="tome-title"><b lang="ko">Dual Portal 유합술</b><b lang="en">Dual Portal Fusion (UBE)</b></span>
           </a>
           <div class="tome-body">
@@ -838,7 +846,6 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
         <article class="tome">
           <a class="tome-cover" href="#contact" data-product="one-fusion" aria-label="One Portal Fusion: request the catalog">
             <img src="img/catalog/of-harrison-double.jpg" alt="" width="1500" height="1000" loading="lazy">
-            <span class="tome-logo"><img src="img/logo-light.png" alt="" width="480" height="113"></span>
             <span class="tome-title"><b lang="ko">One Portal 유합술</b><b lang="en">One Portal Fusion</b></span>
           </a>
           <div class="tome-body">
@@ -876,9 +883,10 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
         </dl>
       </div>
       <form class="inquiry" id="inquiry" novalidate>
-        <div class="field"><label for="f-name"><span lang="ko">이름</span> <small lang="en">Name</small></label><input id="f-name" maxlength="80" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-org"><span lang="ko">병원·소속</span> <small lang="en">Hospital or company</small></label><input id="f-org" maxlength="120" name="org" autocomplete="organization" required></div>
-        <div class="field"><label for="f-email"><span lang="ko">이메일</span> <small lang="en">Email</small></label><input id="f-email" maxlength="160" name="email" type="email" autocomplete="email" required></div>
+        <p class="req-note field full"><span><span class="req" aria-hidden="true">*</span> <span lang="ko">필수 항목</span> <span lang="en">Required</span></span></p>
+        <div class="field"><label for="f-name"><span lang="ko">이름</span> <small lang="en">Name</small> <span class="req" aria-hidden="true">*</span></label><input id="f-name" maxlength="80" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-org"><span lang="ko">병원·소속</span> <small lang="en">Hospital or company</small> <span class="req" aria-hidden="true">*</span></label><input id="f-org" maxlength="120" name="org" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email"><span lang="ko">이메일</span> <small lang="en">Email</small> <span class="req" aria-hidden="true">*</span></label><input id="f-email" maxlength="160" name="email" type="email" autocomplete="email" required></div>
         <div class="field"><label for="f-tel"><span lang="ko">연락처</span> <small lang="en">Phone</small></label><input id="f-tel" maxlength="40" name="tel" type="tel" autocomplete="tel"></div>
         <div class="field full"><label for="f-country"><span lang="ko">국가</span> <small lang="en">Country</small></label><input id="f-country" maxlength="60" name="country" autocomplete="country-name" data-ph-ko="예: 대한민국" data-ph-en="e.g. Germany" placeholder="예: 대한민국 / e.g. Germany"></div>
         <div class="field full"><label for="f-product"><span lang="ko">관심 제품</span> <small lang="en">Product of interest</small></label>
@@ -954,6 +962,7 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
       mode = m;
       root.dataset.lang = m;
       root.lang = m === 'en' ? 'en' : 'ko';
+      document.title = m === 'en' ? 'MD&Company | Endoscopic spine surgery instruments' : '엠디앤컴퍼니 | 척추 내시경 수술 기구 MD&Company';
       document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === m)));
       // Native controls can't hide half their text, so they get the right string instead
       document.querySelectorAll('option[data-ko]').forEach(o => { o.textContent = pick(o.dataset.ko, o.dataset.en, ' / '); });
