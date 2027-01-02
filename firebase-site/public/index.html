@@ -420,17 +420,22 @@ button.item-photo, .slides-zoom { display: block; width: 100%; padding: 0; borde
 .viewer-stage.blend img { mix-blend-mode: multiply; }
 .viewer-stage.zoomed { cursor: zoom-out; }
 .viewer-stage.zoomed img { transform: scale(2.4); transition-duration: .3s; }
-.viewer-bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 16px 20px 18px 24px; border-top: 1px solid var(--line); }
+.viewer-bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 20px; padding: 16px 20px 18px 24px; border-top: 1px solid var(--line); }
 .viewer-count { font-size: .8rem; color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
 .viewer-name { display: grid; min-width: 0; }
 .viewer-name b { font-weight: 600; }
 .viewer-name span { font-size: var(--t-small); color: var(--ink-3); }
 .viewer-hint { font-size: .78rem; color: var(--ink-3); align-self: center; margin-right: 6px; }
 .viewer-nav { display: flex; gap: 6px; }
+.viewer-ask { padding-block: .6em; white-space: nowrap; }
+.inquiry { scroll-margin-top: 16px; }
+.asked { margin: 0; padding: 12px 16px; border-radius: 10px; background: #FDF0E1; color: #5A2E00; font-size: var(--t-small); overflow-wrap: anywhere; }
+.asked b { font-weight: 600; }
 .viewer-close { position: absolute; top: 14px; right: 14px; z-index: 2; }
 .viewer-panel .slide-btn { background: color-mix(in srgb, var(--raised) 80%, transparent); }
 @media (prefers-reduced-motion: reduce) { .viewer-stage img { transition: none; } }
-@media (max-width: 600px) { .viewer-hint { display: none; } }
+@media (max-width: 900px) { .viewer-hint { display: none; } }
+@media (max-width: 600px) { .viewer-bar { grid-template-columns: auto minmax(0, 1fr) auto; } .viewer-ask { order: 1; grid-column: 1 / -1; justify-content: center; min-height: 46px; } }
 
 /* Bilingual: Korean first, English right under it in a quieter voice. Korean headings are set in phrase
    chunks (.nw) so a line never breaks inside a phrase such as "세 가지". */
@@ -596,7 +601,7 @@ footer address { font-style: normal; display: grid; gap: 2px; text-align: right;
 
   <section class="featured" aria-labelledby="featured-title">
     <div class="wrap">
-      <div class="featured-photo stage"><img class="zoomable" data-zoom="photo" data-name="Harrison Glider &amp; Dilator" src="img/catalog/of-harrison-set.jpg" alt="크기별로 정렬된 Harrison Glider와 Dilator 세트" width="1500" height="1000"></div>
+      <div class="featured-photo stage"><img class="zoomable" data-zoom="photo" data-zoom-product="dual-fusion" data-name="Harrison Glider &amp; Dilator" src="img/catalog/of-harrison-set.jpg" alt="크기별로 정렬된 Harrison Glider와 Dilator 세트" width="1500" height="1000"></div>
       <div class="featured-body">
         <span class="kicker"><span lang="ko">대표 제품</span> <span lang="en">Featured product</span></span>
         <h2 id="featured-title">Harrison Glider &amp; Dilator</h2>
@@ -883,6 +888,7 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
         </dl>
       </div>
       <form class="inquiry" id="inquiry" novalidate>
+        <p class="asked field full" id="asked" role="status" hidden></p>
         <p class="req-note field full"><span><span class="req" aria-hidden="true">*</span> <span lang="ko">필수 항목</span> <span lang="en">Required</span></span></p>
         <div class="field"><label for="f-name"><span lang="ko">이름</span> <small lang="en">Name</small> <span class="req" aria-hidden="true">*</span></label><input id="f-name" maxlength="80" name="name" autocomplete="name" required></div>
         <div class="field"><label for="f-org"><span lang="ko">병원·소속</span> <small lang="en">Hospital or company</small> <span class="req" aria-hidden="true">*</span></label><input id="f-org" maxlength="120" name="org" autocomplete="organization" required></div>
@@ -918,6 +924,7 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
     <div class="viewer-bar">
       <span class="viewer-count" id="viewer-count"></span>
       <span class="viewer-name"><b id="viewer-name"></b><span id="viewer-code"></span></span>
+      <button class="btn btn-primary viewer-ask" type="button" id="viewer-ask"><span lang="ko">이 기구 문의하기</span><small lang="en">Ask about this instrument</small></button>
       <span class="viewer-nav">
         <span class="viewer-hint"><span lang="ko">사진을 누르면 확대돼요</span> <span lang="en">Click the photo to zoom</span></span>
         <button class="slide-btn" type="button" id="viewer-prev" aria-label="이전 사진"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3 5 8l5 5"/></svg></button>
@@ -1288,6 +1295,27 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
     });
   })();
 
+  /* ---------- Ask about one instrument ----------
+     Picks the product line and adds the instrument's name to the message. What the visitor already wrote stays. */
+  function askAbout(it) {
+    const form = document.getElementById('inquiry'), msg = document.getElementById('f-msg'), note = document.getElementById('asked');
+    const label = it.code ? `${it.name} (${it.code})` : it.name;
+    const line = `${Lang.pick('문의 기구', 'Instrument', ' / ')}: ${label}`;
+    if (!msg.value.includes(label) && msg.value.length + line.length + 1 <= msg.maxLength) msg.value = msg.value.trim() ? `${msg.value.trimEnd()}\n${line}` : `${line}\n`;
+    document.getElementById('f-product').value = it.product || (/\/dd-/.test(it.src) ? 'dual-decomp' : /\/of-/.test(it.src) ? 'one-fusion' : 'dual-fusion');
+    const name = () => Object.assign(document.createElement('b'), { textContent: it.name });
+    const ko = Object.assign(document.createElement('span'), { lang: 'ko' }), en = Object.assign(document.createElement('span'), { lang: 'en' });
+    ko.append('문의 내용에 ', name(), ' 이름을 넣었습니다.');
+    en.append(name(), ' was added to your message.');
+    note.replaceChildren(ko, ' ', en);
+    note.hidden = false;
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    form.scrollIntoView({ block: 'start' });
+    const first = [...form.querySelectorAll('.field input[required]')].find(i => !i.value) || msg;
+    if (matchMedia('(hover: hover)').matches) first.focus({ preventScroll: true });   // on a phone this would throw the keyboard over the form
+  }
+  document.getElementById('inquiry').addEventListener('reset', () => { document.getElementById('asked').hidden = true; });
+
   /* ---------- Photo viewer ---------- */
   const Viewer = (() => {
     const dlg = document.getElementById('viewer');
@@ -1323,6 +1351,7 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
     prev.addEventListener('click', () => go(-1));
     next.addEventListener('click', () => go(1));
     document.getElementById('viewer-close').addEventListener('click', () => dlg.close());
+    document.getElementById('viewer-ask').addEventListener('click', () => { const it = list[k]; opener = null; dlg.close(); askAbout(it); });
     dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });   // click outside the panel
     dlg.addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
     dlg.addEventListener('close', () => { if (opener && opener.focus) opener.focus(); });
@@ -1352,7 +1381,7 @@ Today S-MEDiOn makes the instruments and MD&amp;Company supplies them to hospita
   document.querySelectorAll('img[data-zoom]').forEach(el => {
     el.tabIndex = 0;
     el.setAttribute('role', 'button');
-    const item = im => ({ src: im.currentSrc || im.src, name: im.dataset.name || im.alt, code: im.dataset.code, white: im.dataset.zoom === 'white' });
+    const item = im => ({ src: im.currentSrc || im.src, name: im.dataset.name || im.alt, code: im.dataset.code, product: im.dataset.zoomProduct, white: im.dataset.zoom === 'white' });
     const openIt = () => {
       const group = el.dataset.group ? [...document.querySelectorAll(`.proc-step img[data-group="${el.dataset.group}"]`)] : [el];
       // The sticky stage holds copies of the step photos, so match by source rather than by element
